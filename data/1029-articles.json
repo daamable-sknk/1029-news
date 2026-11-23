@@ -2,8 +2,8 @@
   "meta": {
     "title": "1029 이태원 참사 언론 목록",
     "since": "2022-10-29",
-    "last_updated": "2026-11-22T07:42:12Z",
-    "total_count": 101883,
+    "last_updated": "2026-11-23T08:31:22Z",
+    "total_count": 101891,
     "sources": [
       "bigkinds",
       "google_news",
@@ -11,6 +11,62 @@
     ]
   },
   "items": [
+    {
+      "id": "a1029-2026-11-23-c681dac3b0",
+      "title": "[고길섶의 변산면 이야기-12] 금구원 야외조각공원의 숨겨진 이야기들",
+      "published_at": "2026-11-23",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.ibuan.com/news/articleView.html?idxno=56838",
+      "url_canon": "https://www.ibuan.com/news/articleView.html?idxno=56838",
+      "note": "",
+      "collected_at": "2026-11-23",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-11-23-549e59bc6a",
+      "title": "[단독]“철수한 의료소에서 지시받았다”…이태원 유족 40명, 구급기록·...",
+      "published_at": "2026-11-23",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.khan.co.kr/article/202611231542011",
+      "url_canon": "https://www.khan.co.kr/article/202611231542011",
+      "note": "",
+      "collected_at": "2026-11-23",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-11-23-90b11dcc6b",
+      "title": "법원 ‘중요 사건’ 언급하며 변론재개했는데…2주 동안 몰랐던 담당 검...",
+      "published_at": "2026-11-23",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.hani.co.kr/arti/society/society_general/1288622.html",
+      "url_canon": "https://www.hani.co.kr/arti/society/society_general/1288622.html",
+      "note": "",
+      "collected_at": "2026-11-23",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-11-23-01f91a41e2",
+      "title": "[민선9기]\"용산공원 1cm도 개발 안 돼\"…'일수불퇴' 김경대 구청장",
+      "published_at": "2026-11-23",
+      "author": "",
+      "publisher": "",
+      "url": "https://news.tf.co.kr/read/life/2391911.htm",
+      "url_canon": "https://news.tf.co.kr/read/life/2391911.htm",
+      "note": "",
+      "collected_at": "2026-11-23",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
     {
       "id": "a1029-2026-11-22-2025a9edd6",
       "title": "[단독] 법원 '중요 사건' 보완 요구했는데…담당검사는 2주간 몰랐다",
@@ -66,6 +122,48 @@
       "collector": "auto",
       "source": "naver",
       "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2026-11-22-d46f779635",
+      "title": "수원특례시의회, 생활시설 확충·관광 연계·주민 권익 보호 촉구",
+      "published_at": "2026-11-22",
+      "author": "",
+      "publisher": "",
+      "url": "http://www.newstown.co.kr/news/articleView.html?idxno=722864",
+      "url_canon": "http://www.newstown.co.kr/news/articleView.html?idxno=722864",
+      "note": "",
+      "collected_at": "2026-11-23",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-11-22-ae6b0cb63a",
+      "title": "법원의 변론재개, 당일까지 전달 못받은 담당검사",
+      "published_at": "2026-11-22",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.fnnews.com/news/202611221823164649",
+      "url_canon": "https://www.fnnews.com/news/202611221823164649",
+      "note": "",
+      "collected_at": "2026-11-23",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-11-22-691187249e",
+      "title": "“무엇을 기억하고 애도해야 하는가”",
+      "published_at": "2026-11-22",
+      "author": "",
+      "publisher": "",
+      "url": "http://www.kjdaily.com/article.php?aid=1795337003693071073",
+      "url_canon": "http://www.kjdaily.com/article.php?aid=1795337003693071073",
+      "note": "",
+      "collected_at": "2026-11-23",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
     },
     {
       "id": "a1029-2026-11-21-d52d9d89b1",
@@ -14906,6 +15004,20 @@
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-29-2e63b2ceb9",
+      "title": "[포토뉴스] 이태원 참사 4주기 기억식 광화문서 엄수…대통령 첫 참석",
+      "published_at": "2026-10-29",
+      "author": "",
+      "publisher": "",
+      "url": "https://news-s.kr/view.html?id=L261029214019457f",
+      "url_canon": "https://news-s.kr/view.html?id=L261029214019457f",
+      "note": "",
+      "collected_at": "2026-11-23",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q2"
     },
     {
       "id": "a1029-2026-10-28-b54c5a9888",
