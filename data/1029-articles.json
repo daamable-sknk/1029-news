@@ -2,8 +2,8 @@
   "meta": {
     "title": "1029 이태원 참사 언론 목록",
     "since": "2022-10-29",
-    "last_updated": "2026-11-28T08:38:52Z",
-    "total_count": 102092,
+    "last_updated": "2026-11-29T08:15:45Z",
+    "total_count": 102105,
     "sources": [
       "bigkinds",
       "google_news",
@@ -11,6 +11,62 @@
     ]
   },
   "items": [
+    {
+      "id": "a1029-2026-11-29-df8672a077",
+      "title": "[단독]똑같은 ‘이태원 참사 막말’인데 위자료는 반토막…뒤늦게 소송 낸 유족에 달라진 법원 판단 - 경향신문",
+      "published_at": "2026-11-29",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZTlGSkd4VnEta1prWFVaQXY4SnVOdGtrM2RmTlo5a18yQWU0TUk1djNsSGgycFZFTW9TajY4UFFXYjhtM3ZxS0NQWWtDamljdFJnRjByNXlxd9IBX0FVX3lxTE1nbUxEeE9UY2lTdlN2aVAxYnJsZnpwc0REQ0Q1R3k3OC1vbmlkZ0djWEprN2NJQ0thdkJyNGV3QU5mTFBnbXpRN0xjS2JaX1pybWUwTExtOFBJLTFtcTFN?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZTlGSkd4VnEta1prWFVaQXY4SnVOdGtrM2RmTlo5a18yQWU0TUk1djNsSGgycFZFTW9TajY4UFFXYjhtM3ZxS0NQWWtDamljdFJnRjByNXlxd9IBX0FVX3lxTE1nbUxEeE9UY2lTdlN2aVAxYnJsZnpwc0REQ0Q1R3k3OC1vbmlkZ0djWEprN2NJQ0thdkJyNGV3QU5mTFBnbXpRN0xjS2JaX1pybWUwTExtOFBJLTFtcTFN?oc=5",
+      "note": "",
+      "collected_at": "2026-11-29",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-11-29-24e90d0986",
+      "title": "기록물 달라고 했더니 ‘사본 불가’…열람 절차 더 까다롭게 만든 이태원특조위 - 중앙일보",
+      "published_at": "2026-11-29",
+      "author": "",
+      "publisher": "중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2aXhFSUg4VDJueVdTa0dXM0U5dmFoZ3BaeW4yQkhiVHJYLS0zSzhMYUQ1WmdCZFNKQ2tqMWk1S1ZSOUR1ZXp6bWtYOVgtSmkyX2NKcllR?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2aXhFSUg4VDJueVdTa0dXM0U5dmFoZ3BaeW4yQkhiVHJYLS0zSzhMYUQ1WmdCZFNKQ2tqMWk1S1ZSOUR1ZXp6bWtYOVgtSmkyX2NKcllR?oc=5",
+      "note": "",
+      "collected_at": "2026-11-29",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q2"
+    },
+    {
+      "id": "a1029-2026-11-29-21b5e79ca0",
+      "title": "기록물 달라고 했더니 ‘사본 불가’…열람 절차 더 까다롭게 만든 이태...",
+      "published_at": "2026-11-29",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.joongang.co.kr/article/25482891",
+      "url_canon": "https://www.joongang.co.kr/article/25482891",
+      "note": "",
+      "collected_at": "2026-11-29",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-11-29-cdb326d6de",
+      "title": "[단독]똑같은 ‘이태원 참사 막말’인데 위자료는 반토막…뒤늦게 소송...",
+      "published_at": "2026-11-29",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.khan.co.kr/article/202611291512001",
+      "url_canon": "https://www.khan.co.kr/article/202611291512001",
+      "note": "",
+      "collected_at": "2026-11-29",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
     {
       "id": "a1029-2026-11-28-d8f940737a",
       "title": "고양시의회, ‘이태원참사 피해자 지원 조례안’ 본회의 상정 무산 - 고양신문",
@@ -119,6 +175,34 @@
       "url_canon": "https://www.chosun.com/national/weekend/2026/11/28/GEEFRPUXAZDZ5JPDY724VZVPZE",
       "note": "",
       "collected_at": "2026-11-28",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-11-28-a75616d201",
+      "title": "두 차례 특검 이어 ‘내란 특수본’ 출범 임박…중수청 10여명, 경찰 60여...",
+      "published_at": "2026-11-28",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.segye.com/newsView/20261127511083?OutUrl=naver",
+      "url_canon": "https://www.segye.com/newsView/20261127511083?OutUrl=naver",
+      "note": "",
+      "collected_at": "2026-11-29",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-11-28-8016ddb559",
+      "title": "대통령님, '아기를 위하여' 넣은 살균제를 기억하십니까",
+      "published_at": "2026-11-28",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289088&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+      "url_canon": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289088&CMPT_CD=P0010",
+      "note": "",
+      "collected_at": "2026-11-29",
       "collector": "auto",
       "source": "naver",
       "query_id": "Q1"
@@ -25408,6 +25492,20 @@
       "query_id": "Q1"
     },
     {
+      "id": "a1029-2026-10-25-c28329412d",
+      "title": "이태원 참사 4주기 추모식…서울시, 열흘간 ‘핼러윈 특별대책’ - KBS 뉴스",
+      "published_at": "2026-10-25",
+      "author": "",
+      "publisher": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14bjd5VS1CRHZLTUNRTDk2NkFDSDd6X2h0UlBQRGhUTVpZeWZMM0thT0gzMjFVQVNGeElxRThHSVNHenFMMXFaRmE2dkpvUlZGMVFHTGZZY0l3a1E?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14bjd5VS1CRHZLTUNRTDk2NkFDSDd6X2h0UlBQRGhUTVpZeWZMM0thT0gzMjFVQVNGeElxRThHSVNHenFMMXFaRmE2dkpvUlZGMVFHTGZZY0l3a1E?oc=5",
+      "note": "",
+      "collected_at": "2026-11-29",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
       "id": "a1029-2026-10-24-e9ceeedbaa",
       "title": "오세훈, '항소심 무죄' 다음날 공개 행보…與 \"돈 오갔는데 왜 무죄인가...",
       "published_at": "2026-10-24",
@@ -36046,6 +36144,20 @@
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q2"
+    },
+    {
+      "id": "a1029-2026-10-19-8932b3037d",
+      "title": "“4년 지났지만, 진실은 멀리”… 이태원참사 대전대책위, 4주기 추모주간 선포 및 대전시 요구사항 발표 - 노동과세계",
+      "published_at": "2026-10-19",
+      "author": "",
+      "publisher": "노동과세계",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoRzFxVUU0Y2lDbmpra21Fa1JMeUpUQ1JXMkJmMVFSUHJVN3pJR2R0TlItSnlWT3F2aGRJY1lfajdMN013RXRuaXRfWHppWjNwZC11V3NxdEJ5TnFRMDVqcWJUeTFYSnVHVzBmOGNR0gFyQVVfeXFMUFFSSE1FRzVXbnhtVDNaaHZadDRGX3JGNFQ2dmZjVlk3bjFOU2xzYlVzaEc1Q3ZVN2FtTzJtNkFtT1JyNG5QVDE0MmNfSDFIcllPNXNoVlRZSFROYVI2dlE1eWJPMHRpMEJOWFRzc0toV05R?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoRzFxVUU0Y2lDbmpra21Fa1JMeUpUQ1JXMkJmMVFSUHJVN3pJR2R0TlItSnlWT3F2aGRJY1lfajdMN013RXRuaXRfWHppWjNwZC11V3NxdEJ5TnFRMDVqcWJUeTFYSnVHVzBmOGNR0gFyQVVfeXFMUFFSSE1FRzVXbnhtVDNaaHZadDRGX3JGNFQ2dmZjVlk3bjFOU2xzYlVzaEc1Q3ZVN2FtTzJtNkFtT1JyNG5QVDE0MmNfSDFIcllPNXNoVlRZSFROYVI2dlE1eWJPMHRpMEJOWFRzc0toV05R?oc=5",
+      "note": "",
+      "collected_at": "2026-11-29",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
     },
     {
       "id": "a1029-2026-10-18-abb34b93ab",
@@ -51653,6 +51765,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yMmtleXV6RWliSlJXekkzMEUyNU9UaWFDX3pBZ1QzRjdzZVRqYkhPYjQ4aVJoSFdwNGFnSU5GSGw2VjJlU0N6SkZweDMxTkptMXR5ck1sQ2otWUNpcHlzeHFQTm5BckFicFE?oc=5",
       "note": "",
       "collected_at": "2026-11-25",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q2"
+    },
+    {
+      "id": "a1029-2026-09-10-33d41a9caa",
+      "title": "[단독] 이태원 특조위가 해임한 조사국장, 가처분 인용돼 복귀 - 주간조선",
+      "published_at": "2026-09-10",
+      "author": "",
+      "publisher": "주간조선",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90XzZFZ0tsWklfVVdhVWtJekliYlVuX1RrcEFPUTU1clZRMWk0dExVMzJTZDhqZGhKMFBCTmZtSkE4VV9iSi1nNENUenY3YV9VU0UyTElzYWZPaWZlaFF6eVhlaTdlZG51UVNn?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90XzZFZ0tsWklfVVdhVWtJekliYlVuX1RrcEFPUTU1clZRMWk0dExVMzJTZDhqZGhKMFBCTmZtSkE4VV9iSi1nNENUenY3YV9VU0UyTElzYWZPaWZlaFF6eVhlaTdlZG51UVNn?oc=5",
+      "note": "",
+      "collected_at": "2026-11-29",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q2"
@@ -104820,6 +104946,20 @@
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-03-12-691520ff0f",
+      "title": "이상민 \"이태원 도착 시 급한 상황 진정…중대본 문제 아냐\" - 뉴스1",
+      "published_at": "2026-03-12",
+      "author": "",
+      "publisher": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nSnhsbUxZX0JSY2VRSmFCTjJCbENuZmNUSXEwMndLQk1VTGt3RWtYdWJwdzBENDhlay1HYV90ZFFuUVJxMjRGZ3NCeTVHem9LRmc3clRoRHhqcnlwV2R1bnhhUFc?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nSnhsbUxZX0JSY2VRSmFCTjJCbENuZmNUSXEwMndLQk1VTGt3RWtYdWJwdzBENDhlay1HYV90ZFFuUVJxMjRGZ3NCeTVHem9LRmc3clRoRHhqcnlwV2R1bnhhUFc?oc=5",
+      "note": "",
+      "collected_at": "2026-11-29",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
     },
     {
       "id": "bk-2026-03-11-586d2f041c",
@@ -218711,6 +218851,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yeVdKZ1JhNm9UREY2VEVVRXdpZzAySEp5NGViTHQ2NHdqNUZmcnh2MkpLcVJpa3I2RncwNHRqMXNpd0o2NW42M1U1RGFweVZRUmtPM2tlVXA2RkduWlFfbVg1QlUwdnFJd1BJWg?oc=5",
       "note": "",
       "collected_at": "2026-10-03",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
+    },
+    {
+      "id": "a1029-2024-12-15-cc082f46b3",
+      "title": "채상병·이태원참사 기록물 '폐기 금지' 첫 사례…계엄령 문서는? - 뉴스1",
+      "published_at": "2024-12-15",
+      "author": "",
+      "publisher": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6ZTRqTmxEV0N1UVBDRzJlSzRIM0Y3RG5jMWhGT2ZzbDNudDhkVkNGSURXUk5MbEtSdC00LTJpQ0VuYzRYc3JmLXRBVHpaVEtEbFJISjFfMExEWGp1aVFTRFJ3?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6ZTRqTmxEV0N1UVBDRzJlSzRIM0Y3RG5jMWhGT2ZzbDNudDhkVkNGSURXUk5MbEtSdC00LTJpQ0VuYzRYc3JmLXRBVHpaVEtEbFJISjFfMExEWGp1aVFTRFJ3?oc=5",
+      "note": "",
+      "collected_at": "2026-11-29",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q4"
@@ -413772,6 +413926,20 @@
       "query_id": "Q3"
     },
     {
+      "id": "a1029-2024-01-28-7c46ea5698",
+      "title": "윤 대통령, 이태원 특별법 국회로 돌려보낼 듯...9번째 거부권 - 주간조선",
+      "published_at": "2024-01-28",
+      "author": "",
+      "publisher": "주간조선",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnOUhxWWUwUDBxMnVOeDBzRldlc2Y3cHcwYWxFa3g0bmN2UXlPb0kxYUR3ckE4RDFrYzRlazVxek9PX2loT1RnMVBjZGNHTmxnOXF0R296ZkxiN1o4eS1XUEU2ZHRtcHdZY0E?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnOUhxWWUwUDBxMnVOeDBzRldlc2Y3cHcwYWxFa3g0bmN2UXlPb0kxYUR3ckE4RDFrYzRlazVxek9PX2loT1RnMVBjZGNHTmxnOXF0R296ZkxiN1o4eS1XUEU2ZHRtcHdZY0E?oc=5",
+      "note": "",
+      "collected_at": "2026-11-29",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
       "id": "bk-2024-01-27-a43c7c82d6",
       "title": "민주노총 \"윤 대통령 거부권 남용 이태원 특별법 공포해야\"",
       "published_at": "2024-01-27",
@@ -418177,6 +418345,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zZmFzclEwdzl6YVlFZm9LV1QtN0lwTTRsakY0bG5MUXVtdGJrWXlDYjkxYmEtdVV4dmowNTZSUXRmUld0SXV2X2FHY05FejA2dGNIU1pNelFPUWQwODI5bUNmZzY2VTVudkZYOFhyY1ljN29FaTBV?oc=5",
       "note": "",
       "collected_at": "2026-10-24",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2024-01-22-60e4c785db",
+      "title": "오체투지·삭발에 15900배 철야행동…“이태원특별법 즉시 공포” - 뉴스토마토",
+      "published_at": "2024-01-22",
+      "author": "",
+      "publisher": "뉴스토마토",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04eWdFT3lSOHFGckxqd3dtVk9RNEZzU2JrOGhacTRqeXVJQWI5Qm1lRnB2T2RzU3JtV0lmM3JtaHMxalNxNmREakJVMmxLZWVpd0J5ejhkbTVaamVGeVlrbw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04eWdFT3lSOHFGckxqd3dtVk9RNEZzU2JrOGhacTRqeXVJQWI5Qm1lRnB2T2RzU3JtV0lmM3JtaHMxalNxNmREakJVMmxLZWVpd0J5ejhkbTVaamVGeVlrbw?oc=5",
+      "note": "",
+      "collected_at": "2026-11-29",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q3"
