@@ -2,8 +2,8 @@
   "meta": {
     "title": "1029 이태원 참사 언론 목록",
     "since": "2022-10-29",
-    "last_updated": "2026-12-05T08:43:24Z",
-    "total_count": 102191,
+    "last_updated": "2026-12-06T08:29:32Z",
+    "total_count": 102198,
     "sources": [
       "bigkinds",
       "google_news",
@@ -11,6 +11,34 @@
     ]
   },
   "items": [
+    {
+      "id": "a1029-2026-12-06-f5d81a540b",
+      "title": "생명안전기본법 3일부터 시행…안전권·피해자 13개 권리 명시",
+      "published_at": "2026-12-06",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773465",
+      "url_canon": "https://www.gukjenews.com/news/articleView.html?idxno=3773465",
+      "note": "",
+      "collected_at": "2026-12-06",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-06-27034f470e",
+      "title": "용산구, '2026 용산 상권 활력 이벤트' 진행...전통시장·골목형상점가...",
+      "published_at": "2026-12-06",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.cnbizm.com/news/articleView.html?idxno=323870",
+      "url_canon": "https://www.cnbizm.com/news/articleView.html?idxno=323870",
+      "note": "",
+      "collected_at": "2026-12-06",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q3"
+    },
     {
       "id": "a1029-2026-12-05-5244a6eac9",
       "title": "이재명 ＂피도 눈물도 없는 정권, 이태원특별법 거부로 민심 거역마라＂ - 시사타파NEWS",
@@ -513,6 +541,20 @@
       "collected_at": "2026-12-04",
       "collector": "auto",
       "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-02-a5abe63d75",
+      "title": "이태원참사 유족들, 오세훈 고발…\"희생자 수습 과정서 직무유기\" - 연합뉴스 한민족센터",
+      "published_at": "2026-12-02",
+      "author": "",
+      "publisher": "연합뉴스 한민족센터",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IQ0VOZGVBdTRwNm9hM1hZVHZUVm9uYnpleG9aZGpoakpIeVB0UVpjaldVcjJKd3dqb2EtMkUtd0htVHNKUmhYOVFuQVdUcVBjUWZNNG5iSG9uWEJEdDI2c0VuYkgwbkk3VjVwWlRsSVpmVXV6?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5IQ0VOZGVBdTRwNm9hM1hZVHZUVm9uYnpleG9aZGpoakpIeVB0UVpjaldVcjJKd3dqb2EtMkUtd0htVHNKUmhYOVFuQVdUcVBjUWZNNG5iSG9uWEJEdDI2c0VuYkgwbkk3VjVwWlRsSVpmVXV6?oc=5",
+      "note": "",
+      "collected_at": "2026-12-06",
+      "collector": "auto",
+      "source": "google_news",
       "query_id": "Q1"
     },
     {
@@ -24580,6 +24622,20 @@
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-27-6a6049be3a",
+      "title": "\"질문 안 받습니까?\" 이태원 유족들, 특조위원장에 항의한 까닭 - OhmyNews",
+      "published_at": "2026-10-27",
+      "author": "",
+      "publisher": "OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44S2R5VTlTai03WTctXzBzVUkxTzNJbkxIbEd1RlhreE9BdzRHNDR5dHE2bk5jbmhIdUZjZnphY25EMlgtZ1QyRjhleFZncFlXVkhzQlpIT1g4STJ6LVk0Q3VFY01TZ2xMNDR6Z1F3YXhBbW1DUFlB0gF0QVVfeXFMUFJKZWJlZGF5VWVCUElVT21FcEN0Rm5OaEEwSUY2N0dPQmxxQnlQYm85b1JoR2h3ckRmbWNiV3hiUzU5anVHU0MyelJ3a0FQTUJGZkJlel9wQ2dkeWctcGtCSW9tc0pJSzAxR0RUUWVTc3V3OWc?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44S2R5VTlTai03WTctXzBzVUkxTzNJbkxIbEd1RlhreE9BdzRHNDR5dHE2bk5jbmhIdUZjZnphY25EMlgtZ1QyRjhleFZncFlXVkhzQlpIT1g4STJ6LVk0Q3VFY01TZ2xMNDR6Z1F3YXhBbW1DUFlB0gF0QVVfeXFMUFJKZWJlZGF5VWVCUElVT21FcEN0Rm5OaEEwSUY2N0dPQmxxQnlQYm85b1JoR2h3ckRmbWNiV3hiUzU5anVHU0MyelJ3a0FQTUJGZkJlel9wQ2dkeWctcGtCSW9tc0pJSzAxR0RUUWVTc3V3OWc?oc=5",
+      "note": "",
+      "collected_at": "2026-12-06",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q2"
     },
     {
       "id": "a1029-2026-10-26-4bee429303",
@@ -217992,6 +218048,20 @@
       "query_id": "Q4"
     },
     {
+      "id": "a1029-2024-12-19-8f3a49ecfb",
+      "title": "이태원참사 특조위 내년도 예산 '0원'…\"예비비 배정 협의 중\" - 뉴스1",
+      "published_at": "2024-12-19",
+      "author": "",
+      "publisher": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WSTg2dXZ1ZFhBOGdnYUNlU2RFa3lSaEdpbzBja0pFel9CZjNQTDROUmdyMHYtVDNhS2lnNWV6S0hFdU5rS3hoeXVDOUhJNmNGT0ozeXp5Z2FuVDBJa1FfRzhn?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WSTg2dXZ1ZFhBOGdnYUNlU2RFa3lSaEdpbzBja0pFel9CZjNQTDROUmdyMHYtVDNhS2lnNWV6S0hFdU5rS3hoeXVDOUhJNmNGT0ozeXp5Z2FuVDBJa1FfRzhn?oc=5",
+      "note": "",
+      "collected_at": "2026-12-06",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
+    },
+    {
       "id": "bk-2024-12-18-3ac9a6cd35",
       "title": "[문화와 삶]그들은 자기 죄를 알지 못하나이다",
       "published_at": "2024-12-18",
@@ -409881,6 +409951,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50OGZBVGQ3ak0tTFk2QmdSajBxV1MzUHFnMEJnc21SQjA4UlktN3l2dmV3cG80ZHkzd253d1NtTldLRXMtYW41THFiMU9ZQXdyakE?oc=5",
       "note": "",
       "collected_at": "2026-12-05",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2024-01-30-09473e965b",
+      "title": "尹대통령, '이태원 특별법' 거부권 재가 - 경인종합일보",
+      "published_at": "2024-01-30",
+      "author": "",
+      "publisher": "경인종합일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10WEV1bThGN2stNDZfSzJmRmJ1Rkl5MXRYNWVibUxYbGk5eU9FSE1sM0E2WVl4d1lGU01oQlNaUmMwWWxoWi16SDRGRk5wbElsSV83VFlWdWM1bzY0VlFiN2QtQUE2a2RadXU2WnJn0gFyQVVfeXFMTk9LX3ZxTEk0dnhwYU5HOG5EdVpOYVR4YmZ4Y2FqM3RidWdqTW1jUXRKZEpOY2twN0Z5R0lSWFB6YjZZcWpnOUx4R0FqdmRDYUkxelZSZHZUYTQxS193NGkxd3hHQnVSQ25nMVd2TUFqVzV3?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10WEV1bThGN2stNDZfSzJmRmJ1Rkl5MXRYNWVibUxYbGk5eU9FSE1sM0E2WVl4d1lGU01oQlNaUmMwWWxoWi16SDRGRk5wbElsSV83VFlWdWM1bzY0VlFiN2QtQUE2a2RadXU2WnJn0gFyQVVfeXFMTk9LX3ZxTEk0dnhwYU5HOG5EdVpOYVR4YmZ4Y2FqM3RidWdqTW1jUXRKZEpOY2twN0Z5R0lSWFB6YjZZcWpnOUx4R0FqdmRDYUkxelZSZHZUYTQxS193NGkxd3hHQnVSQ25nMVd2TUFqVzV3?oc=5",
+      "note": "",
+      "collected_at": "2026-12-06",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q3"
@@ -1413857,6 +1413941,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RU2xTeFdYbkZ3T1Y1UmktenZrMFl2czdONWRlaWVsVWJkVWhudVVFR0QyTmx6RTVaVG9OeUYwX3VKMmNPeFphUXpSZGloakxCa2pwRHZ3?oc=5",
       "note": "",
       "collected_at": "2026-10-01",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
+    },
+    {
+      "id": "a1029-2022-11-06-8bbc49e74d",
+      "title": "이태원 사고 중대본 브리핑 - 대한민국 정책브리핑",
+      "published_at": "2022-11-06",
+      "author": "",
+      "publisher": "대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xemFNeWEzbFRDZ21GZTFLWGVQMjZlMHE5OUhjSXBaajhDRXA0a2ZRU3A3MmVqai1xUDUyMS1mWUFDYzQtUlExT04wZXlFTW1pTGNfLXY4am5rUUx2S3BFX3hJTGgzcUxtbkFiRy00X0JtU2VlVzJJ?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xemFNeWEzbFRDZ21GZTFLWGVQMjZlMHE5OUhjSXBaajhDRXA0a2ZRU3A3MmVqai1xUDUyMS1mWUFDYzQtUlExT04wZXlFTW1pTGNfLXY4am5rUUx2S3BFX3hJTGgzcUxtbkFiRy00X0JtU2VlVzJJ?oc=5",
+      "note": "",
+      "collected_at": "2026-12-06",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q4"
