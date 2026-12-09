@@ -2,8 +2,8 @@
   "meta": {
     "title": "1029 이태원 참사 언론 목록",
     "since": "2022-10-29",
-    "last_updated": "2026-12-08T11:34:47Z",
-    "total_count": 102222,
+    "last_updated": "2026-12-09T12:16:52Z",
+    "total_count": 102237,
     "sources": [
       "bigkinds",
       "google_news",
@@ -11,6 +11,62 @@
     ]
   },
   "items": [
+    {
+      "id": "a1029-2026-12-09-d8bd95ec56",
+      "title": "‘심판권 침해’ 주장한 초유의 탄핵안…법조계 “판례 인용 엉망”",
+      "published_at": "2026-12-09",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.joongang.co.kr/article/25486094",
+      "url_canon": "https://www.joongang.co.kr/article/25486094",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-09-5bb96389f6",
+      "title": "광주·인천 정평위, 정의·평화 일군 반세기",
+      "published_at": "2026-12-09",
+      "author": "",
+      "publisher": "",
+      "url": "https://news.cpbc.co.kr/article/1177516?division=NAVER",
+      "url_canon": "https://news.cpbc.co.kr/article/1177516?division=NAVER",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-09-dc183a0486",
+      "title": "서울 중구정신건강복지센터, 복지부 평가 3회 연속 최우수 등급 획득",
+      "published_at": "2026-12-09",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.job-post.co.kr/news/articleView.html?idxno=244204",
+      "url_canon": "https://www.job-post.co.kr/news/articleView.html?idxno=244204",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-09-8a1ad67333",
+      "title": "중구민 마음건강 20년 지기 '중구정신건강복지센터', 복지부 평가서 3회...",
+      "published_at": "2026-12-09",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.cnbizm.com/news/articleView.html?idxno=324255",
+      "url_canon": "https://www.cnbizm.com/news/articleView.html?idxno=324255",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
     {
       "id": "a1029-2026-12-08-8838598073",
       "title": "광주·인천 정평위 50주년…시대 아픔 껴안고 연대 소명 되새기다",
@@ -164,6 +220,20 @@
       "collector": "auto",
       "source": "naver",
       "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2026-12-08-196b6c0c58",
+      "title": "[만물상] ‘서사의 왜곡’이라는 거짓말",
+      "published_at": "2026-12-08",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.chosun.com/opinion/manmulsang/2026/12/08/ASGJIEM5DRGJNMP5AAX5J4FRM4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "url_canon": "https://www.chosun.com/opinion/manmulsang/2026/12/08/ASGJIEM5DRGJNMP5AAX5J4FRM4",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
     },
     {
       "id": "a1029-2026-12-07-661102fd84",
@@ -18492,6 +18562,48 @@
       "query_id": "Q1"
     },
     {
+      "id": "a1029-2026-10-29-c46f79c8a0",
+      "title": "인사말 하는 이태원참사 유가족협 운영위원장 - 연합뉴스",
+      "published_at": "2026-10-29",
+      "author": "",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaYXNkVDZSakY2cTBSX1o0WGRvem5tVVBCc1VfZmRtSW9icnZ5emZwSWxXOTU0S2oyZzBHbTlrR3pqU2pjMjVXbzF1YWNCQjVJbm5NM2JvaVphX2fSAWBBVV95cUxOaDJUbGFiUHZJMFB4dzlDR3VmLXBxc1pnWlJjb2RJTE1zQ0dQdzgxaWE2bm1iYkNJUWxNdmZCam9fVWV5b3dTaVpCcUV4SWwtMjJJclhNSVFud0tyQTJQdXE?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaYXNkVDZSakY2cTBSX1o0WGRvem5tVVBCc1VfZmRtSW9icnZ5emZwSWxXOTU0S2oyZzBHbTlrR3pqU2pjMjVXbzF1YWNCQjVJbm5NM2JvaVphX2fSAWBBVV95cUxOaDJUbGFiUHZJMFB4dzlDR3VmLXBxc1pnWlJjb2RJTE1zQ0dQdzgxaWE2bm1iYkNJUWxNdmZCam9fVWV5b3dTaVpCcUV4SWwtMjJJclhNSVFud0tyQTJQdXE?oc=5",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-29-61d0bdf529",
+      "title": "이태원참사 4주기 - 연합뉴스",
+      "published_at": "2026-10-29",
+      "author": "",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQX3VoOXNjSGQxTnRidzNoOVNkaE5lRjhKc08ta1BrVDc0T3hJUkhIYjFoRmFyekl4WmxUWFBrSG5uQUZDZF8zT256bUVkcm1pN2RZS3dtRFl6U2fSAWBBVV95cUxNS3BuX1dZdmN1YWYwWmVDWlZqYWY4NEJZQkJrVGd3VFFuRXpVSUxZMlhYN29jX2kwZ1k2ekJEeTRwV25zbmdTTWtuSlkySTR2Mll5aGVNLTc0WkZjaEVFWkE?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQX3VoOXNjSGQxTnRidzNoOVNkaE5lRjhKc08ta1BrVDc0T3hJUkhIYjFoRmFyekl4WmxUWFBrSG5uQUZDZF8zT256bUVkcm1pN2RZS3dtRFl6U2fSAWBBVV95cUxNS3BuX1dZdmN1YWYwWmVDWlZqYWY4NEJZQkJrVGd3VFFuRXpVSUxZMlhYN29jX2kwZ1k2ekJEeTRwV25zbmdTTWtuSlkySTR2Mll5aGVNLTc0WkZjaEVFWkE?oc=5",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-29-51b5af7c91",
+      "title": "이태원 참사 4주기 - 연합뉴스",
+      "published_at": "2026-10-29",
+      "author": "",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YRUV2Mkg5Q0ZwOUpBQzVZcWZMZGJBVjJLVk1sdkN4Qm0ybG4tNmRNYXBFT0hGbE1lejEwZ2FWNnMxT2ZyVUd5RllrSFEtZUs3WGpBNzU3YXBrVTDSAWBBVV95cUxPMjZxcDQ5VEZkMWc1eUgwYktwQzk3VFhoLWhCWUJYTEFlYkxnci1PNmljWm5qMmI4OFFHV2pZNFF3VzNzVDRLbkxZSmVuTER2eGNycjVPV3NRVWs2YUM5MFU?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YRUV2Mkg5Q0ZwOUpBQzVZcWZMZGJBVjJLVk1sdkN4Qm0ybG4tNmRNYXBFT0hGbE1lejEwZ2FWNnMxT2ZyVUd5RllrSFEtZUs3WGpBNzU3YXBrVTDSAWBBVV95cUxPMjZxcDQ5VEZkMWc1eUgwYktwQzk3VFhoLWhCWUJYTEFlYkxnci1PNmljWm5qMmI4OFFHV2pZNFF3VzNzVDRLbkxZSmVuTER2eGNycjVPV3NRVWs2YUM5MFU?oc=5",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
       "id": "a1029-2026-10-28-b54c5a9888",
       "title": "이태원참사 4주기…외국인 유가족 \"우리 삶도 여전히 멈춰 있다\" - 연합뉴스",
       "published_at": "2026-10-28",
@@ -28880,6 +28992,34 @@
       "query_id": "Q1"
     },
     {
+      "id": "a1029-2026-10-24-7630be278f",
+      "title": "이태원참사 4주기 앞두고…4대종교 추모 기도회·시민 추모행진 - 연합뉴스",
+      "published_at": "2026-10-24",
+      "author": "",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtT0FlT0JCQ0hOMFdLLU50Nm5rQWd1SnI3ckZWVGVkeHZ3T1FaWUNFTU1hMktJRUVTN1BSLXNUMThsNW9UY2hlWHhvN0Z6aTNLTTRBd1A5bzktWXM?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtT0FlT0JCQ0hOMFdLLU50Nm5rQWd1SnI3ckZWVGVkeHZ3T1FaWUNFTU1hMktJRUVTN1BSLXNUMThsNW9UY2hlWHhvN0Z6aTNLTTRBd1A5bzktWXM?oc=5",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-24-cb3653a4e9",
+      "title": "이태원 참사 4주기 추모행사, 묵념하는 참석자들 - 연합뉴스",
+      "published_at": "2026-10-24",
+      "author": "",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNRS1QTGVva2I5RUhKSGstcGFETUJnZHF2Y3gwQjJGQ3RLMExmZGhhMTRtcnI0dFdYRUEzUG1PWWFGOFMwcHk1RnpENmpSY1pCUW94OW9BWm9zbTDSAWBBVV95cUxOT2ZiNEJBNWpXYTN6aXdtT3NMUmcyM3lwQWg3YlBSV1FsUXAzenA3Q2x6RWVHUHVBamcxNnNWXzVUOUlzNjFabHhaWkZHTVFZOXdrNU5uSWkwWkJ5UXp5X0o?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNRS1QTGVva2I5RUhKSGstcGFETUJnZHF2Y3gwQjJGQ3RLMExmZGhhMTRtcnI0dFdYRUEzUG1PWWFGOFMwcHk1RnpENmpSY1pCUW94OW9BWm9zbTDSAWBBVV95cUxOT2ZiNEJBNWpXYTN6aXdtT3NMUmcyM3lwQWg3YlBSV1FsUXAzenA3Q2x6RWVHUHVBamcxNnNWXzVUOUlzNjFabHhaWkZHTVFZOXdrNU5uSWkwWkJ5UXp5X0o?oc=5",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
       "id": "a1029-2026-10-23-fd89a5343a",
       "title": "'10·29이태원참사 피해지원·추모' 전용 누리집 개통 - 대한민국 정책브리핑",
       "published_at": "2026-10-23",
@@ -38176,6 +38316,20 @@
       "query_id": "Q1"
     },
     {
+      "id": "a1029-2026-10-17-5dc2a0f785",
+      "title": "이태원 참사4주기 도심걷기 - 연합뉴스",
+      "published_at": "2026-10-17",
+      "author": "",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnell0Ql9WVkFDQTVDVHNRY3NSVmxfLVZsaTBYOV9tZ0NTSW5LY0pYX29qaXN1QkI0MnBJbUpzRWJLX3dpUXFOcDhvS2N5UENELW42M2dwTHctaXfSAWBBVV95cUxOZl9pNlBqU0NINDRybmM5VkcxbnhuM0hOUXF1Zk5STllSZ3Vpdy1qcUN1cy00anV1amJDNXVub24yQk9vTUlCc09GNkpXSWtHdFJjSHFfMlFYSmFiTXJVTG4?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnell0Ql9WVkFDQTVDVHNRY3NSVmxfLVZsaTBYOV9tZ0NTSW5LY0pYX29qaXN1QkI0MnBJbUpzRWJLX3dpUXFOcDhvS2N5UENELW42M2dwTHctaXfSAWBBVV95cUxOZl9pNlBqU0NINDRybmM5VkcxbnhuM0hOUXF1Zk5STllSZ3Vpdy1qcUN1cy00anV1amJDNXVub24yQk9vTUlCc09GNkpXSWtHdFJjSHFfMlFYSmFiTXJVTG4?oc=5",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
       "id": "a1029-2026-10-16-b78461eb1c",
       "title": "10·29 이태원 참사 4주기, 유가족들 청년들에게 점심 제공 - 뉴시스",
       "published_at": "2026-10-16",
@@ -46322,6 +46476,20 @@
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q2"
+    },
+    {
+      "id": "a1029-2026-10-01-73e2967be7",
+      "title": "10.29 이태원 참사 4주기 '기억과 애도의 날' - 연합뉴스",
+      "published_at": "2026-10-01",
+      "author": "",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCUk1YZG5sUDFOT2lLbnRxVkI1RE9yRUl5YnNya0Q4UnVTT3NvNzJtVGFjNEpIQXJuTG9HUWpyY2hIUkE1aGdkZ2lVNzZIVmVodlEwUG0xbktfTFHSAWBBVV95cUxPQUU2T3kxd0dNV1NULUd6TzJzcWNwSnptYmdQc3RTT0szZ2xtdXZ0VGtzYko1TE9rY2JhRmR5M2xBOENyNzFyRlNpNGpDYWpTSzFTYXRpMVJGRjBza28xS1Y?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCUk1YZG5sUDFOT2lLbnRxVkI1RE9yRUl5YnNya0Q4UnVTT3NvNzJtVGFjNEpIQXJuTG9HUWpyY2hIUkE1aGdkZ2lVNzZIVmVodlEwUG0xbktfTFHSAWBBVV95cUxPQUU2T3kxd0dNV1NULUd6TzJzcWNwSnptYmdQc3RTT0szZ2xtdXZ0VGtzYko1TE9rY2JhRmR5M2xBOENyNzFyRlNpNGpDYWpTSzFTYXRpMVJGRjBza28xS1Y?oc=5",
+      "note": "",
+      "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
     },
     {
       "id": "a1029-2026-09-30-b667ba7b37",
@@ -60039,6 +60207,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vZGZFUW5qYVdqZ3NwUjhxWFEtZEliQUhiRk8zaVIxV19rcGN6X1BDNWcxcDJ3dnhwZTB1YUR2MTBjdFhvVlhFOWZ0TWpkYjMyTVl0NTB6RlFBdw?oc=5",
       "note": "",
       "collected_at": "2026-10-21",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2026-09-03-54c698bd4f",
+      "title": "국회, 본회의서 이태원특별법 개정안 등 비쟁점 법안 처리 - 데일리굿뉴스",
+      "published_at": "2026-09-03",
+      "author": "",
+      "publisher": "데일리굿뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZVUJVUzM0TkFCclZUeXhHQk83ejB4Nl83dDhsYkRLOVJLckxrSkRZX2poV1ZUSEhUNW1pOFZ1dENJTHlVbU9NSm9xLXdxRFV4WUd2NHRuUFVUcVVVMEE0MHJzcDdyaG83VF9aZQ?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZVUJVUzM0TkFCclZUeXhHQk83ejB4Nl83dDhsYkRLOVJLckxrSkRZX2poV1ZUSEhUNW1pOFZ1dENJTHlVbU9NSm9xLXdxRFV4WUd2NHRuUFVUcVVVMEE0MHJzcDdyaG83VF9aZQ?oc=5",
+      "note": "",
+      "collected_at": "2026-12-09",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q3"
@@ -221775,6 +221957,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VUTlPeUwzbHI1UHg0bGhUanRKRE4wY3RnbUNrdnMyOTNLMTB4NEdCXzZ1M0F3c1p5MEVmaE1UWlBNUVZ3dllyX2ZLMERrWnR3M1VKTXJfUnRTM0U?oc=5",
       "note": "",
       "collected_at": "2026-11-24",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
+    },
+    {
+      "id": "a1029-2024-12-13-015e289b25",
+      "title": "국가기록원, 고 채상병 수사·이태원참사 관련 기록물 폐기 금지 결정 통보 - 경향신문",
+      "published_at": "2024-12-13",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUMzRDbEhlYzNsTGFYWEVuY1hIUF94R05VM0FsdGJzWWZLNU1YQm5wSjh1N3Y3cUxhTC1faHc4c01HRXpUNnRqb25BWTNRQmQtcFRobkNNeXVjZw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUMzRDbEhlYzNsTGFYWEVuY1hIUF94R05VM0FsdGJzWWZLNU1YQm5wSjh1N3Y3cUxhTC1faHc4c01HRXpUNnRqb25BWTNRQmQtcFRobkNNeXVjZw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-09",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q4"
@@ -410287,6 +410483,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10WEV1bThGN2stNDZfSzJmRmJ1Rkl5MXRYNWVibUxYbGk5eU9FSE1sM0E2WVl4d1lGU01oQlNaUmMwWWxoWi16SDRGRk5wbElsSV83VFlWdWM1bzY0VlFiN2QtQUE2a2RadXU2WnJn0gFyQVVfeXFMTk9LX3ZxTEk0dnhwYU5HOG5EdVpOYVR4YmZ4Y2FqM3RidWdqTW1jUXRKZEpOY2twN0Z5R0lSWFB6YjZZcWpnOUx4R0FqdmRDYUkxelZSZHZUYTQxS193NGkxd3hHQnVSQ25nMVd2TUFqVzV3?oc=5",
       "note": "",
       "collected_at": "2026-12-06",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2024-01-30-39d3d619f1",
+      "title": "[윤 대통령 ‘이태원특별법’ 거부권] 여 “1일 당장” 야 “천천히”…재표결 시점 줄다리기 팽팽 - 경향신문",
+      "published_at": "2024-01-30",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15N2ZSOHRjUEVrN1pUblhqbmtnZURHQmxlV1NjNzExTFZQMng2b3d0ZXhuTndzV2VyM0Z0ZWRyajM1YnZnblRyR2Z4czN1WnJpY3FWdlRSV1dYUQ?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15N2ZSOHRjUEVrN1pUblhqbmtnZURHQmxlV1NjNzExTFZQMng2b3d0ZXhuTndzV2VyM0Z0ZWRyajM1YnZnblRyR2Z4czN1WnJpY3FWdlRSV1dYUQ?oc=5",
+      "note": "",
+      "collected_at": "2026-12-09",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q3"
