@@ -2,8 +2,8 @@
   "meta": {
     "title": "1029 이태원 참사 언론 목록",
     "since": "2022-10-29",
-    "last_updated": "2026-12-10T14:59:10Z",
-    "total_count": 102267,
+    "last_updated": "2026-12-11T16:00:31Z",
+    "total_count": 102277,
     "sources": [
       "bigkinds",
       "google_news",
@@ -11,6 +11,48 @@
     ]
   },
   "items": [
+    {
+      "id": "a1029-2026-12-11-bfdc2735ff",
+      "title": "[티조챗] 33번 탄핵 발의에 인용은 단 2건…민주당의 '탄핵 정치' 이유는...",
+      "published_at": "2026-12-11",
+      "author": "",
+      "publisher": "",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190233.html",
+      "url_canon": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190233.html",
+      "note": "",
+      "collected_at": "2026-12-11",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-11-46ed684452",
+      "title": "돌아온 용혜인의 위로…한준호 청문회서 \"고생많다\"",
+      "published_at": "2026-12-11",
+      "author": "",
+      "publisher": "",
+      "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190232.html",
+      "url_canon": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190232.html",
+      "note": "",
+      "collected_at": "2026-12-11",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-11-8a7d04901e",
+      "title": "[전격시사] 한준호 청문회, 평가는? (김준일) “신뢰 위기·부적격 더 커...",
+      "published_at": "2026-12-11",
+      "author": "",
+      "publisher": "",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736319&ref=A",
+      "url_canon": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736319&ref=A",
+      "note": "",
+      "collected_at": "2026-12-11",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
     {
       "id": "a1029-2026-12-10-b95bd22806",
       "title": "[단독] “선관위도 그만해, 수십 년 해먹었으면 됐잖아”…최씨가 남긴...",
@@ -1423,6 +1465,20 @@
       "collected_at": "2026-11-30",
       "collector": "auto",
       "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-11-29-2822035904",
+      "title": "같은 사람의 ‘이태원 참사 막말’인데…2차 소송 위자료는 1차 때의 ‘반토막’ - 경향신문",
+      "published_at": "2026-11-29",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yMDVSVzZOeGRiTEVxTlRtZGo2UEF3eFdfUnRuVWtia2pUNkJrd3RFRXlheEVuS2ZxNWNYcGU5MGV0RG9DVVhzclkwNzF3ZEdlcEFycWRKZkJmZw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yMDVSVzZOeGRiTEVxTlRtZGo2UEF3eFdfUnRuVWtia2pUNkJrd3RFRXlheEVuS2ZxNWNYcGU5MGV0RG9DVVhzclkwNzF3ZEdlcEFycWRKZkJmZw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-11",
+      "collector": "auto",
+      "source": "google_news",
       "query_id": "Q1"
     },
     {
@@ -29286,6 +29342,20 @@
       "query_id": "Q1"
     },
     {
+      "id": "a1029-2026-10-24-31973b6f87",
+      "title": "10·29 이태원참사 4주기 추모 행사 열려 - KBS 뉴스",
+      "published_at": "2026-10-24",
+      "author": "",
+      "publisher": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmMHF4M1FNTmpXTmNjS0V0eTkteEdob0FlY3c5Q0p0R1NBRjBxMkEzdGpNUTRSUy01Z2JBVE1xSkFPZzR5amt3eEhUcFFKMGxISXBtQk43N244STA?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmMHF4M1FNTmpXTmNjS0V0eTkteEdob0FlY3c5Q0p0R1NBRjBxMkEzdGpNUTRSUy01Z2JBVE1xSkFPZzR5amt3eEhUcFFKMGxISXBtQk43N244STA?oc=5",
+      "note": "",
+      "collected_at": "2026-12-11",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
       "id": "a1029-2026-10-23-fd89a5343a",
       "title": "'10·29이태원참사 피해지원·추모' 전용 누리집 개통 - 대한민국 정책브리핑",
       "published_at": "2026-10-23",
@@ -36253,6 +36323,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MQ2lZYmNBZmJ0cXE4SzRSTS0zYzQ5V0pVMmtXcGRTcTJfRlAtQm1OSVdOMFZZa3cwQzNoNFRFWFZqaU9xcVNUVkl0X3FHZzk4WmROckxQaDFwY3p5ZmdjeTlwS08wbERmODdXeml6dzA5UUxmd1Qw0gF0QVVfeXFMTnl2RmV0aFBDQWdlOXFoS1RUZnhCOEJGdTZHa0N4b1YxdzFmR1VGZlIwX1NUbFJxUFNxcEE5T2Z0WjlDRVRfby0wbzBxTFNId3dkNE9rOHEycXJublg2cFUyX1o1U3pQWFJGUDktZWt5VzJvaDQ?oc=5",
       "note": "",
       "collected_at": "2026-12-07",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
+    },
+    {
+      "id": "a1029-2026-10-20-3cf1dd7f37",
+      "title": "이태원특조위, 참사 기록물 ‘유족 열람지원’ 규칙 의결…일부 유족은 절차 문제 제기 - 경향신문",
+      "published_at": "2026-10-20",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41d2tTeHZKOGdfLWdEV1JLUXRKTHJDMmpMX1k1S1J5cUdlazlzOG4xMjV3ZDdhMkF1OVRzVjczZjdod045cDhrTTZjN2RRUXJMTzhRaXE4VGFkUQ?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41d2tTeHZKOGdfLWdEV1JLUXRKTHJDMmpMX1k1S1J5cUdlazlzOG4xMjV3ZDdhMkF1OVRzVjczZjdod045cDhrTTZjN2RRUXJMTzhRaXE4VGFkUQ?oc=5",
+      "note": "",
+      "collected_at": "2026-12-11",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q4"
@@ -45185,6 +45269,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1TFdtZnhtcncyRmpMdnRRN29QLUwtdUhzc3Z5c1k0cDdTT2Q2TDJkTWJaTW9iZEdnQWhtUnlkM3JDSW5LdURTenhFM0plRTVRVUxlUjNpY1Vudw?oc=5",
       "note": "",
       "collected_at": "2026-12-10",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-05-895d5ba2ec",
+      "title": "10·29 이태원참사 4주기 기억식 참석 신청 접수···24일엔 시민추모제 - 경향신문",
+      "published_at": "2026-10-05",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SQ3ViMkVVOXJFMi1KaUtZa25fa0xFNks0QXNieVF5eDB2TGtVX3VFVUNmQ0ltYTFVSVBhcTFLdmRKcGhCZFYxTG85YUhfVk1uRnNXaVYyYjRKQQ?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SQ3ViMkVVOXJFMi1KaUtZa25fa0xFNks0QXNieVF5eDB2TGtVX3VFVUNmQ0ltYTFVSVBhcTFLdmRKcGhCZFYxTG85YUhfVk1uRnNXaVYyYjRKQQ?oc=5",
+      "note": "",
+      "collected_at": "2026-12-11",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q1"
@@ -106735,6 +106833,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nSnhsbUxZX0JSY2VRSmFCTjJCbENuZmNUSXEwMndLQk1VTGt3RWtYdWJwdzBENDhlay1HYV90ZFFuUVJxMjRGZ3NCeTVHem9LRmc3clRoRHhqcnlwV2R1bnhhUFc?oc=5",
       "note": "",
       "collected_at": "2026-11-29",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
+    },
+    {
+      "id": "a1029-2026-03-12-b7e94a3eea",
+      "title": "이상민 “이태원 가보니 긴급한 문제 없었다”···“박희영, 윤 부부 벽보제거 자랑” 증언도 나와 - 경향신문",
+      "published_at": "2026-03-12",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XTGtNeldnT25PUUpFUDFIUVg2M21hOFJpN2t4U0N1WjhhZkU2UUV2VEV4ODNqSjVwblNweXZPNFBtbnZwcnROUGNrdkdTRHlMSDVzSUZvaGMtZw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XTGtNeldnT25PUUpFUDFIUVg2M21hOFJpN2t4U0N1WjhhZkU2UUV2VEV4ODNqSjVwblNweXZPNFBtbnZwcnROUGNrdkdTRHlMSDVzSUZvaGMtZw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-11",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q4"
@@ -331378,6 +331490,20 @@
       "query_id": "Q3"
     },
     {
+      "id": "a1029-2024-05-02-9c43f4ed94",
+      "title": "국회, 오늘 본회의… ‘이태원 특별법’ 처리 - Chosunbiz",
+      "published_at": "2024-05-02",
+      "author": "",
+      "publisher": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1FycGxJOXB0ZHBkMERuUkljYXJSTWxndUNxcFlsa3JVSlRtVG5KNko0T1FObkZoSWtZdVF3dXpBVk1rNXd4cFg3MjlCNDVGZkFuVHBJVzQ2MmdaUE1HdkZuUDVEWk05VFhsRTk2TGN5VjFFcDQyYVBhRExKRVo5S3ktNA?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPR1FycGxJOXB0ZHBkMERuUkljYXJSTWxndUNxcFlsa3JVSlRtVG5KNko0T1FObkZoSWtZdVF3dXpBVk1rNXd4cFg3MjlCNDVGZkFuVHBJVzQ2MmdaUE1HdkZuUDVEWk05VFhsRTk2TGN5VjFFcDQyYVBhRExKRVo5S3ktNA?oc=5",
+      "note": "",
+      "collected_at": "2026-12-11",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
       "id": "a1029-2024-05-01-afb22a3024",
       "title": "여야, 이태원 특별법 합의…내일 국회 본회의 - 연합뉴스TV",
       "published_at": "2024-05-01",
@@ -410889,6 +411015,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZTNkZEtZN1JyWGdGa1IwTGRPVnMwUlp1ZFYtMzdsallaUnpOZmhwN29zczBvZkkyTEpQeEJ0ZVRUUTRUUm1KTkRnNktyTG5obkhXUGtNM3ZpdmFM?oc=5",
       "note": "",
       "collected_at": "2026-12-10",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2024-01-30-6dbc6e2780",
+      "title": "[윤 대통령 ‘이태원특별법’ 거부권] 정부 “영장주의 위배…사법·행정부 권한 침해”…특조위, 영장 ‘청구 의뢰’만 할 뿐 기소도 못해 - 경향신문",
+      "published_at": "2024-01-30",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5czBsNzRISjVHcnVmYVB4VGhJZkFHSjZ6Y2xZT0dza0pxZGJoQkVwaDYxMXJGcGVEWmIzMTc4TTg5c25RZ0lZcVZJTUlvdVNLSmYwQmM1OURlUdIBX0FVX3lxTE40N2puZWluaTBpYmExNWN5cFhDbnJDY0JJSWh0eE1iQjNMLVhKblFzYWdNQjQ4bGF3aUd4OG9BdXhnTDZUN3FfZVZRYkZoY3dMdmRZVDllT3BnNUlhXzZj?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5czBsNzRISjVHcnVmYVB4VGhJZkFHSjZ6Y2xZT0dza0pxZGJoQkVwaDYxMXJGcGVEWmIzMTc4TTg5c25RZ0lZcVZJTUlvdVNLSmYwQmM1OURlUdIBX0FVX3lxTE40N2puZWluaTBpYmExNWN5cFhDbnJDY0JJSWh0eE1iQjNMLVhKblFzYWdNQjQ4bGF3aUd4OG9BdXhnTDZUN3FfZVZRYkZoY3dMdmRZVDllT3BnNUlhXzZj?oc=5",
+      "note": "",
+      "collected_at": "2026-12-11",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q3"
