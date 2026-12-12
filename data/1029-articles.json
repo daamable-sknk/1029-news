@@ -2,8 +2,8 @@
   "meta": {
     "title": "1029 이태원 참사 언론 목록",
     "since": "2022-10-29",
-    "last_updated": "2026-12-11T16:00:31Z",
-    "total_count": 102277,
+    "last_updated": "2026-12-12T15:17:38Z",
+    "total_count": 102284,
     "sources": [
       "bigkinds",
       "google_news",
@@ -11,6 +11,62 @@
     ]
   },
   "items": [
+    {
+      "id": "a1029-2026-12-12-b289afc1e1",
+      "title": "무안공항 둔덕에 울린 치유의 연대 \"진실 규명까지 함께\"",
+      "published_at": "2026-12-12",
+      "author": "",
+      "publisher": "",
+      "url": "http://www.bulkyo21.com/news/articleView.html?idxno=65844",
+      "url_canon": "http://www.bulkyo21.com/news/articleView.html?idxno=65844",
+      "note": "",
+      "collected_at": "2026-12-12",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-12-018447baf9",
+      "title": "노무현·박근혜 땐 어땠나…'역대 결정문'으로 본 조희대 쟁점",
+      "published_at": "2026-12-12",
+      "author": "",
+      "publisher": "",
+      "url": "https://news.jtbc.co.kr/article/NB12332702?influxDiv=NAVER",
+      "url_canon": "https://news.jtbc.co.kr/article/NB12332702?influxDiv=NAVER",
+      "note": "",
+      "collected_at": "2026-12-12",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-12-1c30ae8864",
+      "title": "조계종 \"무안공항 참사 아픔 잊지 않고 함께할 것\"",
+      "published_at": "2026-12-12",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.beopbo.com/news/articleView.html?idxno=339637",
+      "url_canon": "https://www.beopbo.com/news/articleView.html?idxno=339637",
+      "note": "",
+      "collected_at": "2026-12-12",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-12-dbabbdb840",
+      "title": "아이를 잃은 뒤 가까운 이들에게 자주 들은 말",
+      "published_at": "2026-12-12",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292777&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+      "url_canon": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292777&CMPT_CD=P0010",
+      "note": "",
+      "collected_at": "2026-12-12",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
     {
       "id": "a1029-2026-12-11-bfdc2735ff",
       "title": "[티조챗] 33번 탄핵 발의에 인용은 단 2건…민주당의 '탄핵 정치' 이유는...",
@@ -18870,6 +18926,20 @@
       "query_id": "Q1"
     },
     {
+      "id": "a1029-2026-10-29-751b1be503",
+      "title": "“진실과 책임 없이 치유도 회복도 없다”…이태원 참사 4주기 기억식의 외침 - 경향신문",
+      "published_at": "2026-10-29",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NeFRBVkNNd19SSzFRZ0xuQTd4UkloZEM3VGI5V2JqbFplaGpEZUZxLTFUZ0RvNGYzczhPdUpFeTdhMU5fQ1ZvRXZ2YkpYN1pWLU9tS2ZhZXh5Zw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NeFRBVkNNd19SSzFRZ0xuQTd4UkloZEM3VGI5V2JqbFplaGpEZUZxLTFUZ0RvNGYzczhPdUpFeTdhMU5fQ1ZvRXZ2YkpYN1pWLU9tS2ZhZXh5Zw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-12",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
       "id": "a1029-2026-10-28-b54c5a9888",
       "title": "이태원참사 4주기…외국인 유가족 \"우리 삶도 여전히 멈춰 있다\" - 연합뉴스",
       "published_at": "2026-10-28",
@@ -21570,6 +21640,20 @@
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q2"
+    },
+    {
+      "id": "a1029-2026-10-28-0f7c80c05d",
+      "title": "[사설]이태원 참사 4주기, 여전히 갈길 먼 안전사회 - 경향신문",
+      "published_at": "2026-10-28",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVdEtZcTg3MXo0MlhaeHhXQzI5TVRhVDJvd25qcGdwcW1xQWRqbjFWM2k4OUU5M0lRTWFncjdHVUdSd2JpQ2Y3VmxsenNyeklDaGVOc05scFVQZw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVdEtZcTg3MXo0MlhaeHhXQzI5TVRhVDJvd25qcGdwcW1xQWRqbjFWM2k4OUU5M0lRTWFncjdHVUdSd2JpQ2Y3VmxsenNyeklDaGVOc05scFVQZw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-12",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
     },
     {
       "id": "a1029-2026-10-27-ae2abffc23",
@@ -64914,6 +64998,20 @@
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-09-01-e6ca937e4e",
+      "title": "국회 행안위, 이태원특조위 활동 기간 ‘1년 연장’ 법안 가결 - 경향신문",
+      "published_at": "2026-09-01",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JMnNLRFplcWl5cm9jWTBCUFgtYXppRnp2V2Q0M0FlOXpkcFhIUnlXaWlCZWd1OVc2U0NhQWhHcXNwbnVpV1lVUkFTWDN5SkVaaGt6MmozeTFrdw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JMnNLRFplcWl5cm9jWTBCUFgtYXppRnp2V2Q0M0FlOXpkcFhIUnlXaWlCZWd1OVc2U0NhQWhHcXNwbnVpV1lVUkFTWDN5SkVaaGt6MmozeTFrdw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-12",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q2"
     },
     {
       "id": "a1029-2026-08-31-f8472abc90",
