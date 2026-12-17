@@ -2,8 +2,8 @@
   "meta": {
     "title": "1029 이태원 참사 언론 목록",
     "since": "2022-10-29",
-    "last_updated": "2026-12-16T12:01:42Z",
-    "total_count": 102404,
+    "last_updated": "2026-12-17T06:50:35Z",
+    "total_count": 102420,
     "sources": [
       "bigkinds",
       "google_news",
@@ -11,6 +11,62 @@
     ]
   },
   "items": [
+    {
+      "id": "a1029-2026-12-17-d4adccc865",
+      "title": "[KBS 열린토론] 박원석 “20%대 지지율? 4050 코어 지지율 떨어져…정치...",
+      "published_at": "2026-12-17",
+      "author": "",
+      "publisher": "",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741522&ref=A",
+      "url_canon": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741522&ref=A",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-17-df76669218",
+      "title": "대한적십자사, 재난심리회복지원 10년간 10만9714건 상담",
+      "published_at": "2026-12-17",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096153",
+      "url_canon": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096153",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-17-cbdd0dea2f",
+      "title": "&lt;아트&아트인&gt; 1994년 태풍 ‘월터와 더그’",
+      "published_at": "2026-12-17",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.ilyosisa.co.kr/news/article.html?no=259518",
+      "url_canon": "https://www.ilyosisa.co.kr/news/article.html?no=259518",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-17-da583ff800",
+      "title": "'하지 않은 일'도 파면 사유가 될까… 역대 탄핵 결정문으로 본 부작위...",
+      "published_at": "2026-12-17",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.hankookilbo.com/news/article/A2026121614130003261?did=NA",
+      "url_canon": "https://www.hankookilbo.com/news/article/A2026121614130003261?did=NA",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
     {
       "id": "a1029-2026-12-16-dbc3ee92ff",
       "title": "‘탄핵기각 이상민’ 헌재결정문 보면, 조희대측 논리 보인다",
@@ -20158,6 +20214,34 @@
       "query_id": "Q1"
     },
     {
+      "id": "a1029-2026-10-29-0f7e54cd80",
+      "title": "이태원 참사 4주기…여야 \"진상규명·재난 대응 강화\" 다짐 - 전남일보|진일보",
+      "published_at": "2026-10-29",
+      "author": "",
+      "publisher": "전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xU2twd1BrQlJpM3ZKMEhKMWlKTERnS0cxWXFyS3RxZ0NhS1JUdWpMQUlETGpxR05jemE2RUJrUjBveDdKVWZSenJNTkpWWG9KVXlrUDlNZXFWdVQxVXNIREpBelMwT2d4Y3pWcVMtdw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xU2twd1BrQlJpM3ZKMEhKMWlKTERnS0cxWXFyS3RxZ0NhS1JUdWpMQUlETGpxR05jemE2RUJrUjBveDdKVWZSenJNTkpWWG9KVXlrUDlNZXFWdVQxVXNIREpBelMwT2d4Y3pWcVMtdw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-29-8e4666c9f0",
+      "title": "[이태원 참사 4주기] 李대통령, 진실 규명·재발 방지 정조준 - 공공뉴스",
+      "published_at": "2026-10-29",
+      "author": "",
+      "publisher": "공공뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TUHNkZ0hjYlpzZ25EWGdxTmxNVUZvYWRwNWtVR2t6d00zelV5VVc2Z2ZpNEkxSG9BaV9saHdUVUhFbTFJc1J2QzlWUnAwSWNPRy03SldtVkkwdVNlRWVXTXZFUTFaNjFhUkHSAW5BVV95cUxNVVM2dFZmWDViempFMVdPQ1BZOHdTV0hnVnRLQkdsb0NMTkZQWGtFUUp6THpTVU5JdnpJZzE1VFhxX1N3SDVsMHNQcXpYNVo0MVhianEzRXhhbzRMWWZkdnhNR2Z3Nk9TM0todG1oUQ?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TUHNkZ0hjYlpzZ25EWGdxTmxNVUZvYWRwNWtVR2t6d00zelV5VVc2Z2ZpNEkxSG9BaV9saHdUVUhFbTFJc1J2QzlWUnAwSWNPRy03SldtVkkwdVNlRWVXTXZFUTFaNjFhUkHSAW5BVV95cUxNVVM2dFZmWDViempFMVdPQ1BZOHdTV0hnVnRLQkdsb0NMTkZQWGtFUUp6THpTVU5JdnpJZzE1VFhxX1N3SDVsMHNQcXpYNVo0MVhianEzRXhhbzRMWWZkdnhNR2Z3Nk9TM0todG1oUQ?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
+    },
+    {
       "id": "a1029-2026-10-28-b54c5a9888",
       "title": "이태원참사 4주기…외국인 유가족 \"우리 삶도 여전히 멈춰 있다\" - 연합뉴스",
       "published_at": "2026-10-28",
@@ -22911,6 +22995,48 @@
       "url_canon": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuX1VLV2Rtb2xXTUxuTTF3S2p0V3k2eGxJdUZtTWE5OUViSm10ZE1vdmt3cnZVVnR0UDZaNmVVbW1kaWd1NWFBZEhlRVE5Y29TY0VlbUFSaVdGMUVqMEhyZFZBblFndHdMRnh30gFwQVVfeXFMTk56azR4MFdBTExVQU1NemdoN1FtTFpJWXhWTVVGRnBpNjBNdEYtYlduYUprU1pLX2w2dXViSFRqY05OUFdzSERqNWNQM1FxclZObzdodXlRY2RNZ2s1V3owd1dNNFVtbDYwLXZEajkzbw?oc=5",
       "note": "",
       "collected_at": "2026-12-15",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-28-15de4b82b6",
+      "title": "눈물 흘린 이태원 참사 외국인 유가족…“조사 과정 소통도 어려워” - KBS 뉴스",
+      "published_at": "2026-10-28",
+      "author": "",
+      "publisher": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iNHAxdHVaZHVRMUdwZk51Zno0enVkOFh1VHNoSGlMN1QweVpadEk5c0dSeUFmZDV5QjlOdGxzODhmczhPbzdRRFI2dWZqcWVJWkZwTHlPSGtqNWs?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iNHAxdHVaZHVRMUdwZk51Zno0enVkOFh1VHNoSGlMN1QweVpadEk5c0dSeUFmZDV5QjlOdGxzODhmczhPbzdRRFI2dWZqcWVJWkZwTHlPSGtqNWs?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-28-8dfa862b5e",
+      "title": "가족을 잃은 나라에 돌아와 다시 묻는다…이태원 참사 외국인 유가족들의 4년 - 경향신문",
+      "published_at": "2026-10-28",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44ZnN0QUNMYkNqeXpTNjhnZ1BHOVZCVUVxMFR2d1QyX3BIX0tqLUNVeWNiNllLWnBCOHRveVFmZ2RxRWQ5bFJLMGhUUjBFMlY3WjBOd2R5UU9hZw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44ZnN0QUNMYkNqeXpTNjhnZ1BHOVZCVUVxMFR2d1QyX3BIX0tqLUNVeWNiNllLWnBCOHRveVFmZ2RxRWQ5bFJLMGhUUjBFMlY3WjBOd2R5UU9hZw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-28-9689bbc1cf",
+      "title": "게임 속 전쟁씬에 이태원 참사 실제 영상 ‘경악’···유가족 협회, ‘콜 오브 듀티’ 제작사 액티비전에 삭제 요구 - 경향신문",
+      "published_at": "2026-10-28",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZNWxsZ1cyejJydDN4X2xadWRwMUZ5SHhucGdDaDVxaTd0dWpMRDBrZFBsTmsyZ1d3bmxNVVBFcG1pTjg0RTdkU2JnblFObm5zNTdDOThucHg3Zw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZNWxsZ1cyejJydDN4X2xadWRwMUZ5SHhucGdDaDVxaTd0dWpMRDBrZFBsTmsyZ1d3bmxNVVBFcG1pTjg0RTdkU2JnblFObm5zNTdDOThucHg3Zw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q1"
@@ -26666,6 +26792,34 @@
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q2"
+    },
+    {
+      "id": "a1029-2026-10-27-73a98d6b39",
+      "title": "10·29이태원참사 4주기…'그날을, 그리고 당신을' 기억합니다 - 대한민국 정책브리핑",
+      "published_at": "2026-10-27",
+      "author": "",
+      "publisher": "대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92eTYyM1cwMUgtVXRGeUVoSzdjWUhDR3ZUSTZjZlBPRzBRejZPTDFCVWtEZWJGMW9RR3RPcTQ4M1NQOWVYamRXOHJMS1hxNy1scDAxZzZHX2xJLXpnRjYtOE1oUkhlMkprd0M2UQ?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92eTYyM1cwMUgtVXRGeUVoSzdjWUhDR3ZUSTZjZlBPRzBRejZPTDFCVWtEZWJGMW9RR3RPcTQ4M1NQOWVYamRXOHJMS1hxNy1scDAxZzZHX2xJLXpnRjYtOE1oUkhlMkprd0M2UQ?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-10-27-d7eec25cc3",
+      "title": "[오마이포토] 이태원참사 특별조사위원회 중간보고회 - OhmyNews",
+      "published_at": "2026-10-27",
+      "author": "",
+      "publisher": "OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT1BtcGNrRkdNWHpZN0ZvNHd6Xy1zQ2NEUDViUFZZNFppc0xtYVhaeE5kVHEwRHdvM0NWRDBGUTZFREFvdmxCd3dyejVRTWRPckI1eEQyem1ZbVFEd0J5Ym50cnZyTGhaRzJCenpSY1pPSVNlalMzNEZiVGVfTjQyS0ZYa3BHbExqX2pfRjhn0gF0QVVfeXFMT0VCU2M0X2s1MkZpLVJiTjNLOUI2U2QyN2xOU254clc0SWZSN05SLW8yUHJTaGtCbFJ4cm9GTnRzV0pJZEJRX2dmNmZyQWVBM1ZpRWZ3ZjlKX09zYVp2T094bFZ0VEt3M010M2kzS3oxWkZBN0o?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT1BtcGNrRkdNWHpZN0ZvNHd6Xy1zQ2NEUDViUFZZNFppc0xtYVhaeE5kVHEwRHdvM0NWRDBGUTZFREFvdmxCd3dyejVRTWRPckI1eEQyem1ZbVFEd0J5Ym50cnZyTGhaRzJCenpSY1pPSVNlalMzNEZiVGVfTjQyS0ZYa3BHbExqX2pfRjhn0gF0QVVfeXFMT0VCU2M0X2s1MkZpLVJiTjNLOUI2U2QyN2xOU254clc0SWZSN05SLW8yUHJTaGtCbFJ4cm9GTnRzV0pJZEJRX2dmNmZyQWVBM1ZpRWZ3ZjlKX09zYVp2T094bFZ0VEt3M010M2kzS3oxWkZBN0o?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
     },
     {
       "id": "a1029-2026-10-26-4bee429303",
@@ -333044,6 +333198,20 @@
       "query_id": "Q3"
     },
     {
+      "id": "a1029-2024-05-02-d3205cba25",
+      "title": "여야 합의 '이태원특별법', 참사 발생 551일만에 국회 통과 - 조세일보",
+      "published_at": "2024-05-02",
+      "author": "",
+      "publisher": "조세일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vaWlzZDMxT2pwbzAtWnpBbEIzWWhiMTRkd1hEcHk2TDVVa2xFNFk0Q01CblVNRENCbWo4aElXQ2F1TUVsdXJNeDd0aGxOa0hEV2p1VGVxTDVfRW5yeU5Ka3JnYzYtLWFFak5qbE5uZUo?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vaWlzZDMxT2pwbzAtWnpBbEIzWWhiMTRkd1hEcHk2TDVVa2xFNFk0Q01CblVNRENCbWo4aElXQ2F1TUVsdXJNeDd0aGxOa0hEV2p1VGVxTDVfRW5yeU5Ka3JnYzYtLWFFak5qbE5uZUo?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
       "id": "a1029-2024-05-01-afb22a3024",
       "title": "여야, 이태원 특별법 합의…내일 국회 본회의 - 연합뉴스TV",
       "published_at": "2024-05-01",
@@ -416851,6 +417019,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5anRUTzNQXzFoVklZRnVrT21zZFhoMlE5d2NTTndFYllCYVRKZFo1dUdMU3daUDJZeS1NdE8wUkhrUi1NMERFQmxNOGx4QWtZVktuNnpqZnp1M2dZMzl4cnpoc3hqZUNFYmfSAWZBVV95cUxPS3RCRHlhTnJkSWxaSC16c1JJY1FSdmtXRWttNlBHM0dEejl1LTUzTnJtZE1YR1dpQUV4cFFpZkhfYTA1b3BGMGtva1N2Snl5bVdTQW93WkJCRDN6dGE0em12V1Q0N1E?oc=5",
       "note": "",
       "collected_at": "2026-12-16",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2024-01-29-c5fb2659c5",
+      "title": "이재명 ＂피도 눈물도 없는 정권, 이태원특별법 거부로 민심 거역마라＂ - 시사타파NEWS",
+      "published_at": "2024-01-29",
+      "author": "",
+      "publisher": "시사타파NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kb2ZiN1JWTTlGTVVqd3pXaVVOVmFWUDVRVERXOVBaR1JXNmNjMXpKZjJGZ09vd2hYMmdpdWFKSnlaTmJvbG5feERqWEhqZlVfb1RBYVBHc2x5RGgyRWfSAWtBVV95cUxPaUF4SDZZd3F5Z2lkLXRGY2Jpd003Ty1XTVFZVkc3dG9yeUVrTjZXcG1EMXBuSjZYa3lTZUZhTDRJLUpvZm5seFlYMFpheXFZaDB5MEFLRm92RU1EbHFwOE9sWTFmZzlPSGRCUQ?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kb2ZiN1JWTTlGTVVqd3pXaVVOVmFWUDVRVERXOVBaR1JXNmNjMXpKZjJGZ09vd2hYMmdpdWFKSnlaTmJvbG5feERqWEhqZlVfb1RBYVBHc2x5RGgyRWfSAWtBVV95cUxPaUF4SDZZd3F5Z2lkLXRGY2Jpd003Ty1XTVFZVkc3dG9yeUVrTjZXcG1EMXBuSjZYa3lTZUZhTDRJLUpvZm5seFlYMFpheXFZaDB5MEFLRm92RU1EbHFwOE9sWTFmZzlPSGRCUQ?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q3"
@@ -666134,6 +666316,20 @@
       "query_id": "Q3"
     },
     {
+      "id": "a1029-2023-04-19-cf164df4c0",
+      "title": "野 발의 예정 이태원특별법 ‘특검 수사’ 강제조항 논란…與 “재난 정쟁화 중지해야” - 서울Pn",
+      "published_at": "2023-04-19",
+      "author": "",
+      "publisher": "서울Pn",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aODBybGJCVlUzUnlWWE4yNG1HcW9FX04wTXBROU10U1k1Y2N1eTJURkRoZ2d2SjN5VnFyVC1SWnRyT2xjYUZjbWhOaTMyb0tRWlpGcHBFWm1qVVBsU0pvMWhSTWZLZ0l3RVpLX05JQVVZNGVvWGhBUGVn?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5aODBybGJCVlUzUnlWWE4yNG1HcW9FX04wTXBROU10U1k1Y2N1eTJURkRoZ2d2SjN5VnFyVC1SWnRyT2xjYUZjbWhOaTMyb0tRWlpGcHBFWm1qVVBsU0pvMWhSTWZLZ0l3RVpLX05JQVVZNGVvWGhBUGVn?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
       "id": "bk-2023-04-18-9a1fea3016",
       "title": "[사설] 무소불위 이태원 특조위, 참사 정쟁화 더는 안 된다",
       "published_at": "2023-04-18",
@@ -854194,6 +854390,20 @@
       "reporter": "김윤정",
       "source_file": "NewsResult_20230101-20230630.xlsx",
       "category1": "정치>국회_정당"
+    },
+    {
+      "id": "a1029-2023-01-03-c61444e094",
+      "title": "도를 넘는 '2차 가해'... 대책도 의지도 없는 정부 - 뉴스타파",
+      "published_at": "2023-01-03",
+      "author": "",
+      "publisher": "뉴스타파",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MbFlRMVJZeWlMTHp5RW5JWGpNSWZESUtYekR6V2FQNy1Xei1VNGkwSEtlZ09VOHZlTzFOVVBId0xuOFc0em40Undn?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MbFlRMVJZeWlMTHp5RW5JWGpNSWZESUtYekR6V2FQNy1Xei1VNGkwSEtlZ09VOHZlTzFOVVBId0xuOFc0em40Undn?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
     },
     {
       "id": "bk-2023-01-02-71062494c4",
@@ -1271758,6 +1271968,20 @@
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2022-11-11-b42dc86dc4",
+      "title": "[이태원 핼러윈 참사]재난에 활용 못한 ‘재난안전통신망’…중대본 “미흡 인정, 합동 훈련할 것” - 경향신문",
+      "published_at": "2022-11-11",
+      "author": "",
+      "publisher": "경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzcllSWFJCSmxQV0pxaHFCZ3IyNm5TQ1ZIMG5hRHdQWmppcEVFRzluZW04cE05NlFXMWpzbUtlR1lsWFY2Sms0TE1BYXBhbXBpVXh4QzR1eWZid9IBX0FVX3lxTE9DRkVQM0dnaUZ3UEdHeUFreGhtVlJROVZ6ZGhZNVpKQjZhdXA1eVNXUzY0LWZUR1VaMzhjV2xxMW1hYk1POUt6MktrMThNX0tpNlFVbWFscWhsOUhrZmhV?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzcllSWFJCSmxQV0pxaHFCZ3IyNm5TQ1ZIMG5hRHdQWmppcEVFRzluZW04cE05NlFXMWpzbUtlR1lsWFY2Sms0TE1BYXBhbXBpVXh4QzR1eWZid9IBX0FVX3lxTE9DRkVQM0dnaUZ3UEdHeUFreGhtVlJROVZ6ZGhZNVpKQjZhdXA1eVNXUzY0LWZUR1VaMzhjV2xxMW1hYk1POUt6MktrMThNX0tpNlFVbWFscWhsOUhrZmhV?oc=5",
+      "note": "",
+      "collected_at": "2026-12-17",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
     },
     {
       "id": "a1029-2022-11-10-e9b8654248",
