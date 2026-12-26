@@ -2,8 +2,8 @@
   "meta": {
     "title": "1029 이태원 참사 언론 목록",
     "since": "2022-10-29",
-    "last_updated": "2026-12-25T07:19:27Z",
-    "total_count": 102580,
+    "last_updated": "2026-12-26T06:56:33Z",
+    "total_count": 102594,
     "sources": [
       "bigkinds",
       "google_news",
@@ -11,6 +11,62 @@
     ]
   },
   "items": [
+    {
+      "id": "a1029-2026-12-26-5a57be968d",
+      "title": "[영상] 거리에서 성탄의 의미 나눈 그리스도인들",
+      "published_at": "2026-12-26",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401019",
+      "url_canon": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=401019",
+      "note": "",
+      "collected_at": "2026-12-26",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-26-24a9fd3105",
+      "title": "\"이게 무슨 짓인가요\" 1년 내내 '가짜뉴스 엄벌' 경고했던 李대통령",
+      "published_at": "2026-12-26",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339314",
+      "url_canon": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339314",
+      "note": "",
+      "collected_at": "2026-12-26",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-26-5e2f4c85c6",
+      "title": "[잠깐 이 저자] 우리에게 놀이란 뭘까… ‘이태원 클럽’서 찾은 답",
+      "published_at": "2026-12-26",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.chosun.com/culture-life/book/2026/12/26/JSZJOWNDKJDVVDUMWV77EQSB3Q/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "url_canon": "https://www.chosun.com/culture-life/book/2026/12/26/JSZJOWNDKJDVVDUMWV77EQSB3Q",
+      "note": "",
+      "collected_at": "2026-12-26",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-26-dc717a588d",
+      "title": "키세스 시위는 성녀화, 핫팩 총회는 악마화… 진보의 선택적 청년팔이",
+      "published_at": "2026-12-26",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.chosun.com/national/weekend/2026/12/26/GNX5HOWTYRCHRLUC4OE676ERZI/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+      "url_canon": "https://www.chosun.com/national/weekend/2026/12/26/GNX5HOWTYRCHRLUC4OE676ERZI",
+      "note": "",
+      "collected_at": "2026-12-26",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
     {
       "id": "a1029-2026-12-25-a1fad7e9b8",
       "title": "중국 곳곳에서 새해맞이 행사 취소한 이유는?",
@@ -105,6 +161,20 @@
       "url_canon": "https://www.kmib.co.kr/article/20261224501693",
       "note": "",
       "collected_at": "2026-12-25",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-25-655afe18f5",
+      "title": "성탄예배 드린 전국 교회·고난받는 이들과 함께한 새벽송",
+      "published_at": "2026-12-25",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.nocutnews.co.kr/news/6627313?utm_source=naver&utm_medium=article&utm_campaign=20261225212730",
+      "url_canon": "https://www.nocutnews.co.kr/news/6627313",
+      "note": "",
+      "collected_at": "2026-12-26",
       "collector": "auto",
       "source": "naver",
       "query_id": "Q1"
@@ -1409,6 +1479,20 @@
       "collected_at": "2026-12-19",
       "collector": "auto",
       "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-18-edfa2a6804",
+      "title": "국민의힘, 이태원 참사 특조위원에 '윤석열 대통령실 고위인사' 추천 - 뉴스타파",
+      "published_at": "2026-12-18",
+      "author": "",
+      "publisher": "뉴스타파",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyWnZSY2JydDI0ekhFbmd0bjFEOVVUbkhyZjJXTEZ4ZGNZTXlIYkFKaGJIcGhQZEZVUlFMOGczR05tRlNxYUZxNjNyalNZX3FzS2plamd3?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyWnZSY2JydDI0ekhFbmd0bjFEOVVUbkhyZjJXTEZ4ZGNZTXlIYkFKaGJIcGhQZEZVUlFMOGczR05tRlNxYUZxNjNyalNZX3FzS2plamd3?oc=5",
+      "note": "",
+      "collected_at": "2026-12-26",
+      "collector": "auto",
+      "source": "google_news",
       "query_id": "Q1"
     },
     {
@@ -28525,6 +28609,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjSmRYTERsX1dwcko5OGhaSVQwSF9QSGY0dTFVNzFIeXdSZmY3QVNWT0diYTFOeWRDbVM3V2lRTDliODFxcHB6YTdBU0tXUFNyWncw?oc=5",
       "note": "",
       "collected_at": "2026-12-25",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q2"
+    },
+    {
+      "id": "a1029-2026-10-27-a9b10a33dd",
+      "title": "\"참사·희생자 지워라\"… 이태원 특조위, 12월 윤석열·이상민 직접 조사 - 아주경제",
+      "published_at": "2026-10-27",
+      "author": "",
+      "publisher": "아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44S2FLTWFrYjkzb3lRd1dyMzVsdEdTWkFGT2JyOUE2R05iRFB2enNhZENRdUROeTN2ZjluVXRSY1RWcWNYZ3E3anN4bHRvX2pHNHNlVzJDeG5fdw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44S2FLTWFrYjkzb3lRd1dyMzVsdEdTWkFGT2JyOUE2R05iRFB2enNhZENRdUROeTN2ZjluVXRSY1RWcWNYZ3E3anN4bHRvX2pHNHNlVzJDeG5fdw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-26",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q2"
@@ -79956,6 +80054,20 @@
       "query_id": "Q4"
     },
     {
+      "id": "a1029-2026-07-28-1dba83aea2",
+      "title": "이태원참사 다음날 ‘참사’를 ‘사고’로…특조위 회의록 확보 - KBS 뉴스",
+      "published_at": "2026-07-28",
+      "author": "",
+      "publisher": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54SFJXQXlFT3ExQU9BSEw3SG4wX1NVU1p4UTUzR1dONDAwejMwQXVVLXhsMFdwQnRJeHluT2pEODVJajg3aUF5bDJzc05nMDZvZDNXRE9hWHZiYXRBZ2t4b2pBdkwtd1pCRngw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54SFJXQXlFT3ExQU9BSEw3SG4wX1NVU1p4UTUzR1dONDAwejMwQXVVLXhsMFdwQnRJeHluT2pEODVJajg3aUF5bDJzc05nMDZvZDNXRE9hWHZiYXRBZ2t4b2pBdkwtd1pCRngw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-26",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
+    },
+    {
       "id": "bk-2026-07-27-be259e42f1",
       "title": "“세월호 이태원 다 가짜” ‘2차 가해’ 집중 수사해 보니",
       "published_at": "2026-07-27",
@@ -94875,6 +94987,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02YWhZeDU5NGFEUFdOWFlsRGtuaUduUFlPRmk1eEloSWc0NGFzNWpxc2ZiZWpGcUp0a2RCVmxKdF8wVXJFbXFHMWJZbnYxRURzbmdmQjVKbWZOQQ?oc=5",
       "note": "",
       "collected_at": "2026-10-18",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q2"
+    },
+    {
+      "id": "a1029-2026-05-08-fcf33dc3b0",
+      "title": "이태원 특조위, 박희영·송은영 수사 요청 - KBS 뉴스",
+      "published_at": "2026-05-08",
+      "author": "",
+      "publisher": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwQURIWVhhU2pydTBudV90a1B4a0VYZThzUnlxT1NiQkgtSWQ2b2JMVXBfVDRFUjR5TEE2UVYtVDVxNzJIc3BaeGdFWU5LcU1veHVFOTNvVlhHSFRheTFFQzV3d1padw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwQURIWVhhU2pydTBudV90a1B4a0VYZThzUnlxT1NiQkgtSWQ2b2JMVXBfVDRFUjR5TEE2UVYtVDVxNzJIc3BaeGdFWU5LcU1veHVFOTNvVlhHSFRheTFFQzV3d1padw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-26",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q2"
@@ -115015,6 +115141,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45RlNFS1diVng0b2FQVzZPVnFmY3VlSlZZTlk3VklKNUxlZUl1YmN1MHg5NlpyaFpXbWlKeG9Ec3UxUWhocThHZHZHb1hPWHEyQmpLcTN3TFRsQdIBX0FVX3lxTE1tN3FXVXhjajZEZHVITFd1bzYzVUtkaElHc3BEQlp6MDRRMklpeklySkpCb1YtTVhnTS1BUk9DX1dWdGJxdURYZHJFS3JlVElYWU40bEd2REZ6bWVQZjgw?oc=5",
       "note": "",
       "collected_at": "2026-08-20",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q2"
+    },
+    {
+      "id": "a1029-2026-02-11-5a98b65c03",
+      "title": "이태원 특조위, 청문회 증인에 윤석열·이상민 채택 - 한겨레",
+      "published_at": "2026-02-11",
+      "author": "",
+      "publisher": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yTjF0ejNCN083U1QyNTdxcHI4YVg4LUxHaUloSlBuNzc4VXdBS1p2MUZjbDN5NDBnVkdyWnl4b0pneWdyQkEyWk5zaGt6c3oxbGdwQkFJYldKVmpBSjZqdUVkakdQcXNyeHJjVGkwR0I2Zw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yTjF0ejNCN083U1QyNTdxcHI4YVg4LUxHaUloSlBuNzc4VXdBS1p2MUZjbDN5NDBnVkdyWnl4b0pneWdyQkEyWk5zaGt6c3oxbGdwQkFJYldKVmpBSjZqdUVkakdQcXNyeHJjVGkwR0I2Zw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-26",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q2"
@@ -335088,6 +335228,20 @@
       "query_id": "Q3"
     },
     {
+      "id": "a1029-2024-05-02-8760fb451b",
+      "title": "'이태원 특별법' 국회 통과...'거부권 법안' 첫 합의 사례 - YTN",
+      "published_at": "2024-05-02",
+      "author": "",
+      "publisher": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qR005enp5NFlHY0psOWc0ZXkyQmllZnMwVVBjbzFsZ3ZheG5fVnpBbmd6THZSb2d3N0lrd3hYdklIYmExYkE0Q0lTTTJ1b1hKT0wwb2xHU2VkSVd3Yksxd203aVRDdktMTlMycHpLOA?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qR005enp5NFlHY0psOWc0ZXkyQmllZnMwVVBjbzFsZ3ZheG5fVnpBbmd6THZSb2d3N0lrd3hYdklIYmExYkE0Q0lTTTJ1b1hKT0wwb2xHU2VkSVd3Yksxd203aVRDdktMTlMycHpLOA?oc=5",
+      "note": "",
+      "collected_at": "2026-12-26",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
       "id": "a1029-2024-05-01-afb22a3024",
       "title": "여야, 이태원 특별법 합의…내일 국회 본회의 - 연합뉴스TV",
       "published_at": "2024-05-01",
@@ -414716,6 +414870,20 @@
       "query_id": "Q3"
     },
     {
+      "id": "a1029-2024-01-30-b9e80355f1",
+      "title": "이태원특별법 재의요구안 의결‥유족 지원책 발표 - MBC 뉴스",
+      "published_at": "2024-01-30",
+      "author": "",
+      "publisher": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZSjgxVDZ4NDJ1QlNvOXFLTHJRZXFOOGdxeFp0bFBDem50dE1iTEFuUGNnUUJnbjEwRTJXQ1ZIcFFEeTJUMlQ5S214R2hBWkFKWk44Y1hfWmY3cjBrcTMzNU03azNYUlRxTDdpaUVzajZFZXJ3N05jNNIBeEFVX3lxTE1vZ3NLTzlsc3hkc2dnUHZNR19jTFd1ZkJQd1k1RXdoTmdNdW5odmxsalFBMFQzRHBEdUxhWXI5ZzRiMTRlY1JRVFZxVWlZSEFJMkxYVV9DTDcyb1ltQnZfa0czX2xnQmMzX3otZ0V0VlNUU0lKR2hmSw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZSjgxVDZ4NDJ1QlNvOXFLTHJRZXFOOGdxeFp0bFBDem50dE1iTEFuUGNnUUJnbjEwRTJXQ1ZIcFFEeTJUMlQ5S214R2hBWkFKWk44Y1hfWmY3cjBrcTMzNU03azNYUlRxTDdpaUVzajZFZXJ3N05jNNIBeEFVX3lxTE1vZ3NLTzlsc3hkc2dnUHZNR19jTFd1ZkJQd1k1RXdoTmdNdW5odmxsalFBMFQzRHBEdUxhWXI5ZzRiMTRlY1JRVFZxVWlZSEFJMkxYVV9DTDcyb1ltQnZfa0czX2xnQmMzX3otZ0V0VlNUU0lKR2hmSw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-26",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
       "id": "a1029-2024-01-29-2933185f5d",
       "title": "인권위원장 “이태원특별법, 조속히 공포를” - 경향신문",
       "published_at": "2024-01-29",
@@ -469074,6 +469242,20 @@
       "reporter": "김기웅",
       "source_file": "NewsResult_20230701-20231231.xlsx",
       "category1": "지역>경기"
+    },
+    {
+      "id": "a1029-2023-12-06-0e3e245911",
+      "title": "홍익표 \"12월 임시국회 첫 본회의에서 이태원 특별법 처리 최선\" - MBC 뉴스",
+      "published_at": "2023-12-06",
+      "author": "",
+      "publisher": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyWldfWlhDWGxna1lGUC1mWldJNWp2cnl3SlBHMVoxTU5VOUVxNVlrTTZtcmxPc21YNldkbFVZZmQyTkZRcUFscEZCVXZjbktvN0hBRGwwVV9fYnQwSkNBUUJLc0ttVzNxaWtqSDJLV3VxSEloZmFwMNIBeEFVX3lxTE9JTms3a0RWX1pBTjJZcVZmZTZSbndrNzlwSmNxd29qaC15Zl9saWxTUjB3WUluNVhiVElpWUhiemlFZmNoMHpCWkJlekM2aUh3V2J4Nm5IOWlKMWRoNkpCZHZyaGZodmI1T1I5UER5SUJQbmVORU4xQw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyWldfWlhDWGxna1lGUC1mWldJNWp2cnl3SlBHMVoxTU5VOUVxNVlrTTZtcmxPc21YNldkbFVZZmQyTkZRcUFscEZCVXZjbktvN0hBRGwwVV9fYnQwSkNBUUJLc0ttVzNxaWtqSDJLV3VxSEloZmFwMNIBeEFVX3lxTE9JTms3a0RWX1pBTjJZcVZmZTZSbndrNzlwSmNxd29qaC15Zl9saWxTUjB3WUluNVhiVElpWUhiemlFZmNoMHpCWkJlekM2aUh3V2J4Nm5IOWlKMWRoNkpCZHZyaGZodmI1T1I5UER5SUJQbmVORU4xQw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-26",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
     },
     {
       "id": "bk-2023-12-05-cf88c3d095",
@@ -1327341,6 +1327523,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xTlpiVkZObVdnemVrX0R1R281MzhtNnN3YVE1end6Vk85RDA1NHMwU1dMNjNoNWZvWnVNcnc4ekE2UjRPRWFiRFNWNGc5bVkxRmd0MUpTMWJPdnPSAWBBVV95cUxOZXlEb3pBSWpTRU1RQ1lPZGNfM2oxTkY0N0VCTlVLd0c0cUQzRjM0bUVxZ2hyc2prQkw2RjhSR2ZsaXNNM2dQel9QX2EtbWtoc3pzNkNXV2FyOVBMWk9VNnY?oc=5",
       "note": "",
       "collected_at": "2026-11-25",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
+    },
+    {
+      "id": "a1029-2022-11-09-a2b86a5c11",
+      "title": "[이태원 참사] 소방청 \"용산소방서장 지휘·상황관리 적극 관여\"(종합2보) - 연합뉴스",
+      "published_at": "2022-11-09",
+      "author": "",
+      "publisher": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JbTl3cDhuRjNJTjF4R29uNi1jRzR3Q3lvRGEtTDFNQjNkY29RRVNjUlBFVVdpWlRGSzRhazBCc1F5cW50eU4zVk9DekRXTThQeU5JLXplVGMyMFHSAWBBVV95cUxQNkxkWlVaYkV6emltNE5QXy10VnF4VXpYQkhFd1lsVGlxZkp1eDdiVVp0Y1BvcDNDdXFEX2pXVG9tamJjRE5IN0hKVmN6aUJHQ0lpQnVONlc0anVOSkxqeTg?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JbTl3cDhuRjNJTjF4R29uNi1jRzR3Q3lvRGEtTDFNQjNkY29RRVNjUlBFVVdpWlRGSzRhazBCc1F5cW50eU4zVk9DekRXTThQeU5JLXplVGMyMFHSAWBBVV95cUxQNkxkWlVaYkV6emltNE5QXy10VnF4VXpYQkhFd1lsVGlxZkp1eDdiVVp0Y1BvcDNDdXFEX2pXVG9tamJjRE5IN0hKVmN6aUJHQ0lpQnVONlc0anVOSkxqeTg?oc=5",
+      "note": "",
+      "collected_at": "2026-12-26",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q4"
