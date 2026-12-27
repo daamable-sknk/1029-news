@@ -2,8 +2,8 @@
   "meta": {
     "title": "1029 이태원 참사 언론 목록",
     "since": "2022-10-29",
-    "last_updated": "2026-12-26T06:56:33Z",
-    "total_count": 102594,
+    "last_updated": "2026-12-27T06:48:21Z",
+    "total_count": 102605,
     "sources": [
       "bigkinds",
       "google_news",
@@ -11,6 +11,62 @@
     ]
   },
   "items": [
+    {
+      "id": "a1029-2026-12-27-aa344ae6ad",
+      "title": "정부 추모식을 거부한 12·29 여객기 참사 유가족을 보며",
+      "published_at": "2026-12-27",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297738&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+      "url_canon": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297738&CMPT_CD=P0010",
+      "note": "",
+      "collected_at": "2026-12-27",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-27-6ae40de4d7",
+      "title": "[황현호 칼럼] 학생운동의 새로운 경향",
+      "published_at": "2026-12-27",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.imaeil.com/page/view/2026122711155691404",
+      "url_canon": "https://www.imaeil.com/page/view/2026122711155691404",
+      "note": "",
+      "collected_at": "2026-12-27",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-27-9f5c73c33d",
+      "title": "릴리 잇 머신·잔물결·장해리··· 올해 놓친 음반들 [단편선과 플리들...",
+      "published_at": "2026-12-27",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58958",
+      "url_canon": "https://www.sisain.co.kr/news/articleView.html?idxno=58958",
+      "note": "",
+      "collected_at": "2026-12-27",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-27-395419d8cd",
+      "title": "野이종욱 \"尹때 與주도 탄핵 중 기각 11건…1인평균 직무정지 187일\"",
+      "published_at": "2026-12-27",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.yna.co.kr/view/AKR20261224154500001?input=1195m",
+      "url_canon": "https://www.yna.co.kr/view/AKR20261224154500001",
+      "note": "",
+      "collected_at": "2026-12-27",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
     {
       "id": "a1029-2026-12-26-5a57be968d",
       "title": "[영상] 거리에서 성탄의 의미 나눈 그리스도인들",
@@ -63,6 +119,34 @@
       "url_canon": "https://www.chosun.com/national/weekend/2026/12/26/GNX5HOWTYRCHRLUC4OE676ERZI",
       "note": "",
       "collected_at": "2026-12-26",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-26-9d36921cea",
+      "title": "12·29 참사 시민추모대회…“진상규명 촉구”",
+      "published_at": "2026-12-26",
+      "author": "",
+      "publisher": "",
+      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748893&ref=A",
+      "url_canon": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748893&ref=A",
+      "note": "",
+      "collected_at": "2026-12-27",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2026-12-26-39ad4fc864",
+      "title": "눈보라 속 다시 부른 179명의 이름…12·29 제주항공 참사 2주기",
+      "published_at": "2026-12-26",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098677",
+      "url_canon": "https://www.jnilbo.com/news/articleView.html?idxno=90000098677",
+      "note": "",
+      "collected_at": "2026-12-27",
       "collector": "auto",
       "source": "naver",
       "query_id": "Q1"
@@ -32716,6 +32800,20 @@
       "query_id": "Q1"
     },
     {
+      "id": "a1029-2026-10-24-cb2e0b8a73",
+      "title": "이태원참사 4주기 추모‥\"160명 희생자들 가슴 깊이 새겨야\" - MBC 뉴스",
+      "published_at": "2026-10-24",
+      "author": "",
+      "publisher": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42RkNLUDNWakFCcURrSUlybUljMzZIQUJxYlo0ZXhndk9TLUstMW95QnZ2aDVseEt4Y0JkT0s0RXBsMnJzSUJENWdOQm1kTXpSeVhjdWFpYjNEOXBhZGRCeFN2N2JVZVlxYVh4bnBXT0NnajVqOFdF?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42RkNLUDNWakFCcURrSUlybUljMzZIQUJxYlo0ZXhndk9TLUstMW95QnZ2aDVseEt4Y0JkT0s0RXBsMnJzSUJENWdOQm1kTXpSeVhjdWFpYjNEOXBhZGRCeFN2N2JVZVlxYVh4bnBXT0NnajVqOFdF?oc=5",
+      "note": "",
+      "collected_at": "2026-12-27",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q1"
+    },
+    {
       "id": "a1029-2026-10-23-fd89a5343a",
       "title": "'10·29이태원참사 피해지원·추모' 전용 누리집 개통 - 대한민국 정책브리핑",
       "published_at": "2026-10-23",
@@ -39725,6 +39823,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41d2tTeHZKOGdfLWdEV1JLUXRKTHJDMmpMX1k1S1J5cUdlazlzOG4xMjV3ZDdhMkF1OVRzVjczZjdod045cDhrTTZjN2RRUXJMTzhRaXE4VGFkUQ?oc=5",
       "note": "",
       "collected_at": "2026-12-11",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q4"
+    },
+    {
+      "id": "a1029-2026-10-20-ecb11e72a1",
+      "title": "이태원참사 특조위, 참사 피해자 기록물 열람 규칙 만들었다 #shorts - OhmyNews",
+      "published_at": "2026-10-20",
+      "author": "",
+      "publisher": "OhmyNews",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zUm5IeHFIQVEzTFZkMnhsenFnVThTSEhPU2VhUWdfdG5BRmpMQXlQTnBYSlNpY2tURFpWWm0yc3pybXVsVi1uZzc4LW02WC1MM1JvLVJmeEZqa1JSQjNlY3VhWnlWM1BxMGxlQjg5VFd3WENyYlU0Tw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zUm5IeHFIQVEzTFZkMnhsenFnVThTSEhPU2VhUWdfdG5BRmpMQXlQTnBYSlNpY2tURFpWWm0yc3pybXVsVi1uZzc4LW02WC1MM1JvLVJmeEZqa1JSQjNlY3VhWnlWM1BxMGxlQjg5VFd3WENyYlU0Tw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-27",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q4"
@@ -64085,6 +64197,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZVUJVUzM0TkFCclZUeXhHQk83ejB4Nl83dDhsYkRLOVJLckxrSkRZX2poV1ZUSEhUNW1pOFZ1dENJTHlVbU9NSm9xLXdxRFV4WUd2NHRuUFVUcVVVMEE0MHJzcDdyaG83VF9aZQ?oc=5",
       "note": "",
       "collected_at": "2026-12-09",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2026-09-03-665043ea25",
+      "title": "여야, 본회의서 '이태원특별법' 등 민생법안 17건 통과...네팔 의연금 의결 - 아주경제",
+      "published_at": "2026-09-03",
+      "author": "",
+      "publisher": "아주경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNYTZkOVZVOUJlR2pQejA1Z1ZRMldNYi14bm92MnVPMTJvbjFxTVdDVFFhcjQzVjlnVS1nVERHYmI4eWl4aWF3ZDNrMWpPWXdVSVRiR0VDbXNYdw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNYTZkOVZVOUJlR2pQejA1Z1ZRMldNYi14bm92MnVPMTJvbjFxTVdDVFFhcjQzVjlnVS1nVERHYmI4eWl4aWF3ZDNrMWpPWXdVSVRiR0VDbXNYdw?oc=5",
+      "note": "",
+      "collected_at": "2026-12-27",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q3"
@@ -339602,6 +339728,20 @@
       "query_id": "Q3"
     },
     {
+      "id": "a1029-2024-05-01-4dbe6a42bc",
+      "title": "여야, ‘특별조사위 구성’ 이태원특별법 수정안에 합의 - 시사저널",
+      "published_at": "2024-05-01",
+      "author": "",
+      "publisher": "시사저널",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xUjhRYnlZRTB5cG00X0g5Z3MxUW8wSHo2dFFMQ3dFTkRrWEhtaVhZTjk0YXJSdm0tdk5GVmdvdHlleVpIdzFXdllFUDJVd3R5RGhxUnNDeGY5aW95SkhEbVBoRWM0N3Niei1tMVZwd9IBc0FVX3lxTE54UzF1OThZeUFiN3pBb3NMT19GbnB4RkNrVXhNUlZPdFQ5WEhBQnVjM2tJcnk3RGxIQmJwVXBZdHhoVXRwTWUxX1VzUXB0TWRtYzQwNTl5ZWtENTBYTThzckFTV1VZaFc1UTZTV1ZOWWZVYWc?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0xUjhRYnlZRTB5cG00X0g5Z3MxUW8wSHo2dFFMQ3dFTkRrWEhtaVhZTjk0YXJSdm0tdk5GVmdvdHlleVpIdzFXdllFUDJVd3R5RGhxUnNDeGY5aW95SkhEbVBoRWM0N3Niei1tMVZwd9IBc0FVX3lxTE54UzF1OThZeUFiN3pBb3NMT19GbnB4RkNrVXhNUlZPdFQ5WEhBQnVjM2tJcnk3RGxIQmJwVXBZdHhoVXRwTWUxX1VzUXB0TWRtYzQwNTl5ZWtENTBYTThzckFTV1VZaFc1UTZTV1ZOWWZVYWc?oc=5",
+      "note": "",
+      "collected_at": "2026-12-27",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
       "id": "bk-2024-04-30-5821434824",
       "title": "민주당 “尹, 총선 민의에 답하는 게 소통 언제 답할 건가”",
       "published_at": "2024-04-30",
@@ -433679,6 +433819,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qVzNRV2VHLUprbzJhc0NKZ0hEMUZxSVVEYVRxc1FWTnR6QnE4RGJaaU0yRS1IaHRTc1MtQXZiNl80V3ROQ1BIbXhrZw?oc=5",
       "note": "",
       "collected_at": "2026-12-23",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2024-01-18-e4e81a20f8",
+      "title": "[뉴스외전 정치 맞수다] 이태원특별법 거부권 건의? \"동료 시민 배신\" VS \"정쟁 위한 입법\" - MBC 뉴스",
+      "published_at": "2024-01-18",
+      "author": "",
+      "publisher": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuc2xmeG01WENEVzd3ZHpzSi1BZGhtM1pWVXZpVUdVbkN2RUw1alR2cnY1T19hNTFWZ21pekc1UHVrZVEwTWZBNTgyVTYtNjNHNjg3SXNLSnUzUzJLTDIwSEROaUd6UXVua0J6SXV6VURhenk4clVyYtIBeEFVX3lxTE9GRWJEdFRlcmVyTnU0MzVsU2RNNWZJQWpLRlZFSTVBQ0laS2dFNFA1WTlyR0F0RjVRTUdhNVFIaFF6QUY4UmJFMG4wRnd6U3dIRFd0N1dzZmU4ZHVjeUJlOHByQWo3VlEyS0RjT2xzTnNvdmxhemhEWA?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuc2xmeG01WENEVzd3ZHpzSi1BZGhtM1pWVXZpVUdVbkN2RUw1alR2cnY1T19hNTFWZ21pekc1UHVrZVEwTWZBNTgyVTYtNjNHNjg3SXNLSnUzUzJLTDIwSEROaUd6UXVua0J6SXV6VURhenk4clVyYtIBeEFVX3lxTE9GRWJEdFRlcmVyTnU0MzVsU2RNNWZJQWpLRlZFSTVBQ0laS2dFNFA1WTlyR0F0RjVRTUdhNVFIaFF6QUY4UmJFMG4wRnd6U3dIRFd0N1dzZmU4ZHVjeUJlOHByQWo3VlEyS0RjT2xzTnNvdmxhemhEWA?oc=5",
+      "note": "",
+      "collected_at": "2026-12-27",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q3"
