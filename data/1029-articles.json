@@ -2,8 +2,8 @@
   "meta": {
     "title": "1029 이태원 참사 언론 목록",
     "since": "2022-10-29",
-    "last_updated": "2027-01-01T07:50:11Z",
-    "total_count": 102728,
+    "last_updated": "2027-01-02T07:26:49Z",
+    "total_count": 102732,
     "sources": [
       "bigkinds",
       "google_news",
@@ -11,6 +11,34 @@
     ]
   },
   "items": [
+    {
+      "id": "a1029-2027-01-02-a86ae16972",
+      "title": "변치 않는 사랑 [2026 올해의 사진]",
+      "published_at": "2027-01-02",
+      "author": "",
+      "publisher": "",
+      "url": "https://www.sisain.co.kr/news/articleView.html?idxno=58990",
+      "url_canon": "https://www.sisain.co.kr/news/articleView.html?idxno=58990",
+      "note": "",
+      "collected_at": "2027-01-02",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2027-01-02-7ecbf6fbba",
+      "title": "‘윤어게인’ 외치며 서울구치소 윤석열 향해 큰절한 사람들, 누구일까",
+      "published_at": "2027-01-02",
+      "author": "",
+      "publisher": "",
+      "url": "https://weekly.khan.co.kr/article/202701020816001",
+      "url_canon": "https://weekly.khan.co.kr/article/202701020816001",
+      "note": "",
+      "collected_at": "2027-01-02",
+      "collector": "auto",
+      "source": "naver",
+      "query_id": "Q1"
+    },
     {
       "id": "a1029-2027-01-01-f37b166cd5",
       "title": "참사 5년 차 맞는 10.29 이태원 유가족들 \"합동수사팀 조속히 구성을\" - 한국공공정책신문",
@@ -93,6 +121,20 @@
       "collected_at": "2027-01-01",
       "collector": "auto",
       "source": "naver",
+      "query_id": "Q1"
+    },
+    {
+      "id": "a1029-2027-01-01-ea55b83ca7",
+      "title": "참사 5년 차 맞는 10.29 이태원 유가족들 \"합동수사팀 조속히 구성을\" - 뉴스N연합",
+      "published_at": "2027-01-01",
+      "author": "",
+      "publisher": "뉴스N연합",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKajNyZ3V3VHAwODlLSTJpMlFFZUx0T0l1bnVsNDVkODZxMW1LVUh0MU0tMnhMWElpSi1ndHhObUl2WFBlelRlbWhn?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBKajNyZ3V3VHAwODlLSTJpMlFFZUx0T0l1bnVsNDVkODZxMW1LVUh0MU0tMnhMWElpSi1ndHhObUl2WFBlelRlbWhn?oc=5",
+      "note": "",
+      "collected_at": "2027-01-02",
+      "collector": "auto",
+      "source": "google_news",
       "query_id": "Q1"
     },
     {
@@ -321829,6 +321871,20 @@
       "url_canon": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GRFg5bjN4bjd1dG5hX3dMSWFmMjItUm04RW4zUnNLQTV2MWxmZFJfOVIxd0RWRmlIM2Utb0RKdFRHUHFSUGZ0MUw1NzZaYmRpNUHSAVNBVV95cUxNOU8yQWszX1p1eDFMTXY3end4aXM1YUoyeWU2MmtMNXBrTjVuS3h4ZlNIb1JOS21OVEs4aEkxdW5lRTlIYXN1dGpvUWVRc1YzajJEYw?oc=5",
       "note": "",
       "collected_at": "2026-10-23",
+      "collector": "auto",
+      "source": "google_news",
+      "query_id": "Q3"
+    },
+    {
+      "id": "a1029-2024-05-14-7f33145344",
+      "title": "한덕수 총리 \"이태원특별법, 대화와 타협 사례\"… 공포안 의결 - 한국일보",
+      "published_at": "2024-05-14",
+      "author": "",
+      "publisher": "한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pVFdmSWtra05vOWF6SXoyQVVVUnBLcE8ySFBrZ24wbDl6a1RsR3duTkZyOWVTYUNkdmdBcVBwTFdIS2RvN1l3aTc4dlJxbGkxRVlvaUxHZ1dnTHNnSS13dERPcVc0endUTnVOQUpB0gFzQVVfeXFMT0hVR1BaQi1UUk1RaU5fMENfTHdvdEQtQlBOVGFkVWJrN3Atcjc4TVM3bnJEdUcyY0owcWFJbjZyeURvd0o4eHNHYnNzUTJpdGhxeG1kdzNNM1dNUFltZDk0dFVVNTZyQU54Ukk5TG1FVlFVYw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pVFdmSWtra05vOWF6SXoyQVVVUnBLcE8ySFBrZ24wbDl6a1RsR3duTkZyOWVTYUNkdmdBcVBwTFdIS2RvN1l3aTc4dlJxbGkxRVlvaUxHZ1dnTHNnSS13dERPcVc0endUTnVOQUpB0gFzQVVfeXFMT0hVR1BaQi1UUk1RaU5fMENfTHdvdEQtQlBOVGFkVWJrN3Atcjc4TVM3bnJEdUcyY0owcWFJbjZyeURvd0o4eHNHYnNzUTJpdGhxeG1kdzNNM1dNUFltZDk0dFVVNTZyQU54Ukk5TG1FVlFVYw?oc=5",
+      "note": "",
+      "collected_at": "2027-01-02",
       "collector": "auto",
       "source": "google_news",
       "query_id": "Q3"
